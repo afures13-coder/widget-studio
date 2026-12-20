@@ -78,7 +78,7 @@ fun StudioScreen(vm: MainViewModel, go: (String) -> Unit) {
     val studioDesign = remember { vm.findDesign(STUDIO_DESIGN_ID) }
     Scaffold(
         containerColor = MaterialTheme.colorScheme.background,
-        floatingActionButton = { ExtendedFloatingActionButton({ go("studio/0") }, icon = { Icon(Icons.Default.Add, null) }, text = { Text("Yeni tasarım") }) },
+        floatingActionButton = { ExtendedFloatingActionButton(onClick = { go("studio/0") }, icon = { Icon(Icons.Default.Add, null) }, text = { Text("Yeni tasarım") }) },
     ) { pad ->
         LazyColumn(Modifier.fillMaxSize().padding(pad), contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
             item {

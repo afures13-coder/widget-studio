@@ -120,7 +120,7 @@ class RefreshWorker(context: Context, params: WorkerParameters) : CoroutineWorke
         val wsa = WidgetStudioApp.get(app)
         val ids = WidgetUpdater.allIds(app)
         if (ids.isEmpty()) return Result.success()
-        val instances = ids.mapNotNull { id -> WidgetUpdater.instance(app, id)?.let { id to it } }
+        val instances = ids.toList().mapNotNull { id -> WidgetUpdater.instance(app, id)?.let { id to it } }
         val needsWeather = instances.any { (_, p) -> p.first.kind in setOf(WidgetKind.WEATHER, WidgetKind.FLIP, WidgetKind.DIGITAL, WidgetKind.ANALOG, WidgetKind.STUDIO) }
         if (needsWeather) wsa.weather.refresh()
         instances.forEach { (id, p) ->
