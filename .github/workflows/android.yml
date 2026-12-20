@@ -40,7 +40,7 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - uses: android-actions/setup-android@v3
+      # Android SDK GitHub runner'da hazir kurulu
 
       - uses: gradle/actions/setup-gradle@v4
         with:
