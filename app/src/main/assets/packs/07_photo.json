@@ -1,0 +1,285 @@
+{
+ "id": "photo",
+ "name": "Photo Collection",
+ "description": "Çerçeve, polaroid, slayt gösterisi, kolaj, fotoğraflı saat ve takvim.",
+ "version": 1,
+ "accent": "#FF8AB3",
+ "designs": [
+  {
+   "id": "ph_frame",
+   "name": "Photo Frame",
+   "description": "Android Fotoğraf Seçici ile fotoğraf seçin.",
+   "kind": "PHOTO",
+   "category": "photo",
+   "layout": "p_frame",
+   "collections": [],
+   "sizes": [
+    "2x2",
+    "4x2",
+    "4x4"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#F2F2F2",
+    "radius": 20
+   },
+   "tags": [],
+   "popularity": 55,
+   "isNew": false,
+   "liveNote": "Fotoğraflar yalnızca cihazda saklanır. Slayt gösterisi ~30 dakikada bir veya dokununca ilerler."
+  },
+  {
+   "id": "ph_polaroid",
+   "name": "Polaroid",
+   "description": "Android Fotoğraf Seçici ile fotoğraf seçin.",
+   "kind": "PHOTO",
+   "category": "photo",
+   "layout": "p_polaroid",
+   "collections": [],
+   "sizes": [
+    "2x2",
+    "4x2",
+    "4x4"
+   ],
+   "style": {
+    "surface": "none"
+   },
+   "tags": [],
+   "popularity": 54,
+   "isNew": false,
+   "liveNote": "Fotoğraflar yalnızca cihazda saklanır. Slayt gösterisi ~30 dakikada bir veya dokununca ilerler."
+  },
+  {
+   "id": "ph_slideshow",
+   "name": "Slideshow",
+   "description": "Android Fotoğraf Seçici ile fotoğraf seçin.",
+   "kind": "PHOTO",
+   "category": "photo",
+   "layout": "p_slideshow",
+   "collections": [],
+   "sizes": [
+    "2x2",
+    "4x2",
+    "4x4"
+   ],
+   "style": {
+    "radius": 24
+   },
+   "tags": [],
+   "popularity": 53,
+   "isNew": false,
+   "liveNote": "Fotoğraflar yalnızca cihazda saklanır. Slayt gösterisi ~30 dakikada bir veya dokununca ilerler."
+  },
+  {
+   "id": "ph_memory",
+   "name": "Daily Memory",
+   "description": "Android Fotoğraf Seçici ile fotoğraf seçin.",
+   "kind": "PHOTO",
+   "category": "photo",
+   "layout": "p_memory",
+   "collections": [],
+   "sizes": [
+    "2x2",
+    "4x2",
+    "4x4"
+   ],
+   "style": {
+    "radius": 24
+   },
+   "tags": [],
+   "popularity": 52,
+   "isNew": false,
+   "liveNote": "Fotoğraflar yalnızca cihazda saklanır. Slayt gösterisi ~30 dakikada bir veya dokununca ilerler."
+  },
+  {
+   "id": "ph_minimal",
+   "name": "Minimal Photo",
+   "description": "Android Fotoğraf Seçici ile fotoğraf seçin.",
+   "kind": "PHOTO",
+   "category": "photo",
+   "layout": "p_minimal",
+   "collections": [],
+   "sizes": [
+    "2x2",
+    "4x2",
+    "4x4"
+   ],
+   "style": {
+    "radius": 26
+   },
+   "tags": [],
+   "popularity": 51,
+   "isNew": false,
+   "liveNote": "Fotoğraflar yalnızca cihazda saklanır. Slayt gösterisi ~30 dakikada bir veya dokununca ilerler."
+  },
+  {
+   "id": "ph_glass",
+   "name": "Glass Photo",
+   "description": "Android Fotoğraf Seçici ile fotoğraf seçin.",
+   "kind": "PHOTO",
+   "category": "photo",
+   "layout": "p_glass",
+   "collections": [],
+   "sizes": [
+    "2x2",
+    "4x2",
+    "4x4"
+   ],
+   "style": {
+    "radius": 26
+   },
+   "tags": [],
+   "popularity": 50,
+   "isNew": false,
+   "liveNote": "Fotoğraflar yalnızca cihazda saklanır. Slayt gösterisi ~30 dakikada bir veya dokununca ilerler."
+  },
+  {
+   "id": "ph_collage",
+   "name": "Collage",
+   "description": "Android Fotoğraf Seçici ile fotoğraf seçin.",
+   "kind": "PHOTO",
+   "category": "photo",
+   "layout": "p_collage",
+   "collections": [],
+   "sizes": [
+    "4x2",
+    "4x4",
+    "2x2"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#101114",
+    "radius": 22
+   },
+   "tags": [],
+   "popularity": 49,
+   "isNew": false,
+   "liveNote": "Fotoğraflar yalnızca cihazda saklanır. Slayt gösterisi ~30 dakikada bir veya dokununca ilerler."
+  },
+  {
+   "id": "ph_favorite",
+   "name": "Favorite Photo",
+   "description": "Android Fotoğraf Seçici ile fotoğraf seçin.",
+   "kind": "PHOTO",
+   "category": "photo",
+   "layout": "p_favorite",
+   "collections": [],
+   "sizes": [
+    "2x2",
+    "4x2",
+    "4x4"
+   ],
+   "style": {
+    "radius": 24
+   },
+   "tags": [],
+   "popularity": 48,
+   "isNew": false,
+   "liveNote": "Fotoğraflar yalnızca cihazda saklanır. Slayt gösterisi ~30 dakikada bir veya dokununca ilerler."
+  },
+  {
+   "id": "ph_film",
+   "name": "Film Strip",
+   "description": "Android Fotoğraf Seçici ile fotoğraf seçin.",
+   "kind": "PHOTO",
+   "category": "photo",
+   "layout": "p_film",
+   "collections": [],
+   "sizes": [
+    "4x2"
+   ],
+   "style": {
+    "radius": 8
+   },
+   "tags": [],
+   "popularity": 47,
+   "isNew": true,
+   "liveNote": "Fotoğraflar yalnızca cihazda saklanır. Slayt gösterisi ~30 dakikada bir veya dokununca ilerler."
+  },
+  {
+   "id": "ph_circle",
+   "name": "Circle Photo",
+   "description": "Android Fotoğraf Seçici ile fotoğraf seçin.",
+   "kind": "PHOTO",
+   "category": "photo",
+   "layout": "p_circle",
+   "collections": [],
+   "sizes": [
+    "2x2",
+    "4x2",
+    "4x4"
+   ],
+   "style": {
+    "accent": "#FFFFFF"
+   },
+   "tags": [],
+   "popularity": 46,
+   "isNew": false,
+   "liveNote": "Fotoğraflar yalnızca cihazda saklanır. Slayt gösterisi ~30 dakikada bir veya dokununca ilerler."
+  },
+  {
+   "id": "ph_stack",
+   "name": "Photo Stack",
+   "description": "Android Fotoğraf Seçici ile fotoğraf seçin.",
+   "kind": "PHOTO",
+   "category": "photo",
+   "layout": "p_stack",
+   "collections": [],
+   "sizes": [
+    "2x2",
+    "4x2",
+    "4x4"
+   ],
+   "style": {
+    "surface": "none"
+   },
+   "tags": [],
+   "popularity": 45,
+   "isNew": true,
+   "liveNote": "Fotoğraflar yalnızca cihazda saklanır. Slayt gösterisi ~30 dakikada bir veya dokununca ilerler."
+  },
+  {
+   "id": "ph_clock",
+   "name": "Photo Clock",
+   "description": "Android Fotoğraf Seçici ile fotoğraf seçin.",
+   "kind": "PHOTO",
+   "category": "photo",
+   "layout": "p_clock",
+   "collections": [
+    "featured"
+   ],
+   "sizes": [
+    "4x2",
+    "2x2"
+   ],
+   "style": {
+    "radius": 24,
+    "font": "light"
+   },
+   "tags": [],
+   "popularity": 44,
+   "isNew": false,
+   "liveNote": "Saat/tarih TextClock ile canlı; fotoğraf cihazda kalır."
+  },
+  {
+   "id": "ph_calendar",
+   "name": "Photo Calendar",
+   "description": "Android Fotoğraf Seçici ile fotoğraf seçin.",
+   "kind": "PHOTO",
+   "category": "photo",
+   "layout": "p_calendar",
+   "collections": [],
+   "sizes": [
+    "4x2",
+    "2x2"
+   ],
+   "style": {
+    "radius": 24
+   },
+   "tags": [],
+   "popularity": 43,
+   "isNew": false,
+   "liveNote": "Saat/tarih TextClock ile canlı; fotoğraf cihazda kalır."
+  }
+ ]
+}

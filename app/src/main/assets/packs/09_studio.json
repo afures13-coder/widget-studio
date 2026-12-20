@@ -1,0 +1,29 @@
+{
+ "id": "studio",
+ "name": "Design Studio",
+ "description": "Tasarım Stüdyosu'nda oluşturduğunuz widget'ları ana ekrana taşıyan şablon.",
+ "version": 1,
+ "accent": "#8B5CF6",
+ "designs": [
+  {
+   "id": "studio_custom",
+   "name": "Stüdyo Tasarımın",
+   "description": "Tasarım Stüdyosu'nda oluşturduğun düzen.",
+   "kind": "STUDIO",
+   "category": "other",
+   "layout": "studio",
+   "collections": [],
+   "sizes": [
+    "4x2",
+    "4x1",
+    "2x2",
+    "4x3"
+   ],
+   "style": {},
+   "tags": [],
+   "popularity": 30,
+   "isNew": false,
+   "liveNote": "Saat ve tarih bileşenleri canlı; hava, pil ve alarm bilgileri ~30 dakikada bir tazelenir."
+  }
+ ]
+}

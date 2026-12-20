@@ -1,0 +1,116 @@
+{
+ "id": "mono_ink",
+ "name": "Mono Ink (Stil Paketi)",
+ "description": "Kâğıt dokulu, siyah-beyaz minimal stil varyantları. İsteğe bağlı paket.",
+ "version": 1,
+ "autoInstall": false,
+ "accent": "#C9CCD3",
+ "designs": [
+  {
+   "id": "mono_clock",
+   "name": "Mono Paper Clock",
+   "description": "Kâğıt üzerinde mürekkep tonları.",
+   "kind": "DIGITAL",
+   "category": "clock",
+   "layout": "digital_bigdate",
+   "collections": [
+    "minimal"
+   ],
+   "sizes": [
+    "4x2"
+   ],
+   "style": {
+    "surface": "paper",
+    "bg": "#F4F1EA",
+    "text": "#1A1A1A",
+    "text2": "#6B6B6B",
+    "accent": "#1A1A1A",
+    "font": "serif",
+    "radius": 14
+   },
+   "tags": [],
+   "popularity": 33,
+   "isNew": true,
+   "liveNote": "Saat ve tarih sistem tarafından canlı güncellenir. Hava/pil gibi ek bilgiler ~30 dakikada bir tazelenir."
+  },
+  {
+   "id": "mono_calendar",
+   "name": "Mono Calendar",
+   "description": "Siyah-beyaz baskı takvim.",
+   "kind": "CALENDAR",
+   "category": "calendar",
+   "layout": "c_split",
+   "collections": [
+    "minimal"
+   ],
+   "sizes": [
+    "4x2"
+   ],
+   "style": {
+    "surface": "paper",
+    "bg": "#F4F1EA",
+    "text": "#1A1A1A",
+    "text2": "#6B6B6B",
+    "accent": "#1A1A1A",
+    "font": "serif",
+    "radius": 14
+   },
+   "tags": [],
+   "popularity": 33,
+   "isNew": true,
+   "liveNote": "Gün değişiminde ve yaklaşık 30 dakikada bir yeniden çizilir. Dokununca takvim uygulaması açılır."
+  },
+  {
+   "id": "mono_weather",
+   "name": "Mono Weather",
+   "description": "Gazete manşeti gibi hava durumu.",
+   "kind": "WEATHER",
+   "category": "weather",
+   "layout": "w_poster",
+   "collections": [
+    "minimal"
+   ],
+   "sizes": [
+    "4x2"
+   ],
+   "style": {
+    "surface": "paper",
+    "bg": "#F4F1EA",
+    "text": "#1A1A1A",
+    "text2": "#6B6B6B",
+    "accent": "#C0392B",
+    "radius": 14
+   },
+   "tags": [],
+   "popularity": 33,
+   "isNew": true,
+   "liveNote": "Open-Meteo verisi seçtiğiniz aralıkla yenilenir. İnternet yoksa son veri, yaşı belirtilerek gösterilir. Dokununca hava ekranı açılır."
+  },
+  {
+   "id": "mono_battery",
+   "name": "Mono Battery",
+   "description": "Mürekkep tonlu pil çubuğu.",
+   "kind": "SYSTEM",
+   "category": "system",
+   "layout": "s_bar",
+   "collections": [
+    "minimal"
+   ],
+   "sizes": [
+    "4x1"
+   ],
+   "style": {
+    "surface": "paper",
+    "bg": "#F4F1EA",
+    "text": "#1A1A1A",
+    "text2": "#6B6B6B",
+    "accent": "#1A1A1A",
+    "radius": 14
+   },
+   "tags": [],
+   "popularity": 33,
+   "isNew": true,
+   "liveNote": "Android widget'ların sürekli güncellenmesine izin vermediği için ~30 dakikada bir yenilenir; anlık değer için widget'a dokunun."
+  }
+ ]
+}

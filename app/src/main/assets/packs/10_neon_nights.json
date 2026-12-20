@@ -1,0 +1,163 @@
+{
+ "id": "neon_nights",
+ "name": "Neon Nights (Stil Paketi)",
+ "description": "Takvim, sistem ve hava widget'ları için neon/siberpunk stil varyantları. İsteğe bağlı paket.",
+ "version": 1,
+ "autoInstall": false,
+ "accent": "#FF2E88",
+ "designs": [
+  {
+   "id": "neon_month",
+   "name": "Neon Month",
+   "description": "Neon çerçeveli aylık takvim.",
+   "kind": "CALENDAR",
+   "category": "calendar",
+   "layout": "c_month",
+   "collections": [
+    "cyberpunk"
+   ],
+   "sizes": [
+    "4x3",
+    "4x4"
+   ],
+   "style": {
+    "surface": "neon",
+    "bg": "#05040B",
+    "accent": "#FF2E88",
+    "text": "#FFE6F2",
+    "text2": "#B07A99"
+   },
+   "tags": [],
+   "popularity": 35,
+   "isNew": true,
+   "liveNote": "Gün değişiminde ve yaklaşık 30 dakikada bir yeniden çizilir. Dokununca takvim uygulaması açılır."
+  },
+  {
+   "id": "neon_week",
+   "name": "Cyber Week",
+   "description": "Siberpunk haftalık şerit.",
+   "kind": "CALENDAR",
+   "category": "calendar",
+   "layout": "c_week",
+   "collections": [
+    "cyberpunk"
+   ],
+   "sizes": [
+    "4x2"
+   ],
+   "style": {
+    "surface": "cyber",
+    "bg": "#0B0A16",
+    "bg2": "#1A0E2E",
+    "accent": "#00E5FF",
+    "border": "#FF2E88",
+    "font": "condensed"
+   },
+   "tags": [],
+   "popularity": 35,
+   "isNew": true,
+   "liveNote": "Gün değişiminde ve yaklaşık 30 dakikada bir yeniden çizilir. Dokununca takvim uygulaması açılır."
+  },
+  {
+   "id": "neon_ring",
+   "name": "Neon Battery Ring",
+   "description": "Parlayan pil halkası.",
+   "kind": "SYSTEM",
+   "category": "system",
+   "layout": "s_ring",
+   "collections": [
+    "cyberpunk"
+   ],
+   "sizes": [
+    "2x2"
+   ],
+   "style": {
+    "surface": "neon",
+    "bg": "#05040B",
+    "accent": "#39FF88",
+    "font": "mono"
+   },
+   "tags": [],
+   "popularity": 35,
+   "isNew": true,
+   "liveNote": "Android widget'ların sürekli güncellenmesine izin vermediği için ~30 dakikada bir yenilenir; anlık değer için widget'a dokunun."
+  },
+  {
+   "id": "neon_dashboard",
+   "name": "Cyber System Panel",
+   "description": "HUD tarzı sistem paneli.",
+   "kind": "SYSTEM",
+   "category": "system",
+   "layout": "s_dashboard",
+   "collections": [
+    "cyberpunk"
+   ],
+   "sizes": [
+    "4x2"
+   ],
+   "style": {
+    "surface": "cyber",
+    "bg": "#0B0A16",
+    "bg2": "#1A0E2E",
+    "accent": "#00E5FF",
+    "border": "#FF2E88",
+    "font": "mono"
+   },
+   "tags": [],
+   "popularity": 35,
+   "isNew": true,
+   "liveNote": "Android widget'ların sürekli güncellenmesine izin vermediği için ~30 dakikada bir yenilenir; anlık değer için widget'a dokunun."
+  },
+  {
+   "id": "neon_weather",
+   "name": "Neon 5 Day",
+   "description": "Neon çizgisel 5 günlük tahmin.",
+   "kind": "WEATHER",
+   "category": "weather",
+   "layout": "w_5day",
+   "collections": [
+    "cyberpunk"
+   ],
+   "sizes": [
+    "4x2",
+    "4x3"
+   ],
+   "style": {
+    "surface": "neon",
+    "bg": "#05050A",
+    "accent": "#00E5FF",
+    "font": "mono"
+   },
+   "tags": [],
+   "popularity": 35,
+   "isNew": true,
+   "liveNote": "Open-Meteo verisi seçtiğiniz aralıkla yenilenir. İnternet yoksa son veri, yaşı belirtilerek gösterilir. Dokununca hava ekranı açılır."
+  },
+  {
+   "id": "neon_terminal_weather",
+   "name": "Terminal Weather",
+   "description": "Komut satırı hava şeridi.",
+   "kind": "WEATHER",
+   "category": "weather",
+   "layout": "w_ticker",
+   "collections": [
+    "cyberpunk"
+   ],
+   "sizes": [
+    "4x1"
+   ],
+   "style": {
+    "surface": "terminal",
+    "bg": "#0C0F0C",
+    "accent": "#39FF88",
+    "text": "#7CFFB0",
+    "font": "mono",
+    "radius": 14
+   },
+   "tags": [],
+   "popularity": 35,
+   "isNew": true,
+   "liveNote": "Open-Meteo verisi seçtiğiniz aralıkla yenilenir. İnternet yoksa son veri, yaşı belirtilerek gösterilir. Dokununca hava ekranı açılır."
+  }
+ ]
+}

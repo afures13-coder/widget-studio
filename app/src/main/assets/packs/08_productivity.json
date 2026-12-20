@@ -1,0 +1,458 @@
+{
+ "id": "productivity",
+ "name": "Productivity, Notes & Tools",
+ "description": "Notlar, yapılacaklar, sayaçlar, pomodoro, kısayollar, döviz, RSS, QR ve günün sözü.",
+ "version": 1,
+ "accent": "#39FF88",
+ "designs": [
+  {
+   "id": "note_sticky",
+   "name": "Yapışkan Not",
+   "description": "Kıvrık köşeli, bantlı kâğıt not.",
+   "kind": "NOTE",
+   "category": "notes",
+   "layout": "n_sticky",
+   "collections": [
+    "featured"
+   ],
+   "sizes": [
+    "2x2",
+    "4x2"
+   ],
+   "style": {
+    "surface": "none"
+   },
+   "tags": [],
+   "popularity": 58,
+   "isNew": false,
+   "liveNote": "Not uygulamada kaydedildiğinde widget hemen güncellenir. Dokununca not açılır."
+  },
+  {
+   "id": "note_quick",
+   "name": "Hızlı Not",
+   "description": "Sade koyu not kartı.",
+   "kind": "NOTE",
+   "category": "notes",
+   "layout": "n_quick",
+   "collections": [
+    "minimal"
+   ],
+   "sizes": [
+    "2x2",
+    "4x2",
+    "4x3"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#101114"
+   },
+   "tags": [],
+   "popularity": 52,
+   "isNew": false,
+   "liveNote": "Not uygulamada kaydedildiğinde widget hemen güncellenir. Dokununca not açılır."
+  },
+  {
+   "id": "note_shopping",
+   "name": "Alışveriş Listesi",
+   "description": "Yuvarlak onay kutulu liste.",
+   "kind": "NOTE",
+   "category": "notes",
+   "layout": "n_shopping",
+   "collections": [],
+   "sizes": [
+    "2x2",
+    "4x3"
+   ],
+   "style": {
+    "surface": "glass",
+    "accent": "#39FF88"
+   },
+   "tags": [],
+   "popularity": 50,
+   "isNew": false,
+   "liveNote": "Not uygulamada kaydedildiğinde widget hemen güncellenir. Dokununca not açılır."
+  },
+  {
+   "id": "note_todo",
+   "name": "Yapılacaklar",
+   "description": "İlerleme çubuklu görev listesi.",
+   "kind": "NOTE",
+   "category": "notes",
+   "layout": "n_todo",
+   "collections": [],
+   "sizes": [
+    "4x2",
+    "4x3",
+    "2x2"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#101114",
+    "accent": "#4D8DFF"
+   },
+   "tags": [],
+   "popularity": 55,
+   "isNew": false,
+   "liveNote": "Not uygulamada kaydedildiğinde widget hemen güncellenir. Dokununca not açılır."
+  },
+  {
+   "id": "tool_countdown",
+   "name": "Geri Sayım",
+   "description": "",
+   "kind": "TOOL",
+   "category": "counter",
+   "layout": "t_countdown",
+   "collections": [],
+   "sizes": [
+    "2x2",
+    "2x1",
+    "4x2"
+   ],
+   "style": {
+    "surface": "gradient",
+    "bg": "#1F3A8A",
+    "bg2": "#0B1020"
+   },
+   "tags": [],
+   "popularity": 50,
+   "isNew": false,
+   "liveNote": "Gün sayısı her gün ve ~30 dakikada bir güncellenir."
+  },
+  {
+   "id": "tool_countup",
+   "name": "İleri Sayım",
+   "description": "",
+   "kind": "TOOL",
+   "category": "counter",
+   "layout": "t_countup",
+   "collections": [],
+   "sizes": [
+    "2x2",
+    "2x1",
+    "4x2"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#101114",
+    "accent": "#2DE1C2"
+   },
+   "tags": [],
+   "popularity": 49,
+   "isNew": false,
+   "liveNote": "Gün sayısı her gün güncellenir."
+  },
+  {
+   "id": "tool_event",
+   "name": "Etkinlik Sayacı",
+   "description": "",
+   "kind": "TOOL",
+   "category": "counter",
+   "layout": "t_event",
+   "collections": [],
+   "sizes": [
+    "2x2",
+    "2x1",
+    "4x2"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#0A0A0A",
+    "accent": "#FF5C7A"
+   },
+   "tags": [],
+   "popularity": 48,
+   "isNew": false,
+   "liveNote": "Gün sayısı her gün güncellenir."
+  },
+  {
+   "id": "tool_special",
+   "name": "Özel Gün Sayacı",
+   "description": "",
+   "kind": "TOOL",
+   "category": "counter",
+   "layout": "t_special",
+   "collections": [],
+   "sizes": [
+    "2x2",
+    "2x1",
+    "4x2"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#101114",
+    "accent": "#FF8AB3"
+   },
+   "tags": [],
+   "popularity": 47,
+   "isNew": false,
+   "liveNote": "Özel günlerinizden en yakını gösterilir."
+  },
+  {
+   "id": "tool_counter",
+   "name": "Görev Sayacı",
+   "description": "",
+   "kind": "TOOL",
+   "category": "productivity",
+   "layout": "t_counter",
+   "collections": [],
+   "sizes": [
+    "2x2",
+    "2x1",
+    "4x2"
+   ],
+   "style": {
+    "surface": "glass"
+   },
+   "tags": [],
+   "popularity": 46,
+   "isNew": false,
+   "liveNote": "Sağa dokun +1, sola dokun −1. Değer bu widget örneğine özeldir."
+  },
+  {
+   "id": "tool_segment_counter",
+   "name": "Dijital Sayaç",
+   "description": "",
+   "kind": "TOOL",
+   "category": "productivity",
+   "layout": "t_segment_counter",
+   "collections": [
+    "cyberpunk"
+   ],
+   "sizes": [
+    "4x1",
+    "2x1"
+   ],
+   "style": {
+    "surface": "led",
+    "bg": "#0A0303",
+    "accent": "#FF3B30"
+   },
+   "tags": [],
+   "popularity": 45,
+   "isNew": false,
+   "liveNote": "Sağa dokun +1, sola dokun −1."
+  },
+  {
+   "id": "tool_goal",
+   "name": "Günlük Hedef",
+   "description": "",
+   "kind": "TOOL",
+   "category": "productivity",
+   "layout": "t_goal",
+   "collections": [],
+   "sizes": [
+    "2x2",
+    "2x1",
+    "4x2"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#101114",
+    "accent": "#4D8DFF"
+   },
+   "tags": [],
+   "popularity": 44,
+   "isNew": false,
+   "liveNote": "Her dokunuş +1; gün değişince sıfırlanır."
+  },
+  {
+   "id": "tool_progress",
+   "name": "İlerleme Göstergesi",
+   "description": "",
+   "kind": "TOOL",
+   "category": "productivity",
+   "layout": "t_progress",
+   "collections": [],
+   "sizes": [
+    "4x2"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#101114",
+    "accent": "#8B5CF6"
+   },
+   "tags": [],
+   "popularity": 43,
+   "isNew": false,
+   "liveNote": "~30 dakikada bir güncellenir; dokununca anında yenilenir."
+  },
+  {
+   "id": "tool_pomodoro",
+   "name": "Pomodoro",
+   "description": "",
+   "kind": "TOOL",
+   "category": "productivity",
+   "layout": "t_pomodoro",
+   "collections": [],
+   "sizes": [
+    "2x2",
+    "2x1",
+    "4x2"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#140A0A",
+    "accent": "#FF5C5C"
+   },
+   "tags": [],
+   "popularity": 42,
+   "isNew": true,
+   "liveNote": "Kalan süre Android Chronometer ile canlı geri sayar. Bitiş etiketi Android'in alarm zamanlamasına göre birkaç dakika gecikebilir."
+  },
+  {
+   "id": "tool_quote",
+   "name": "Motivasyon Sözü",
+   "description": "",
+   "kind": "TOOL",
+   "category": "other",
+   "layout": "t_quote",
+   "collections": [],
+   "sizes": [
+    "4x2",
+    "4x1"
+   ],
+   "style": {
+    "surface": "gradient",
+    "bg": "#3B2A6B",
+    "bg2": "#101114",
+    "accent": "#FFC24D"
+   },
+   "tags": [],
+   "popularity": 41,
+   "isNew": false,
+   "liveNote": "Yaklaşık 30 dakikada bir yeni söz; dokununca yenilenir."
+  },
+  {
+   "id": "tool_quote_day",
+   "name": "Günün Sözü",
+   "description": "",
+   "kind": "TOOL",
+   "category": "other",
+   "layout": "t_quote_day",
+   "collections": [],
+   "sizes": [
+    "4x2",
+    "2x2"
+   ],
+   "style": {
+    "surface": "paper",
+    "bg": "#F4EFE4",
+    "text": "#2A2620",
+    "text2": "#7A6F5E",
+    "accent": "#C0392B",
+    "radius": 16
+   },
+   "tags": [],
+   "popularity": 40,
+   "isNew": false,
+   "liveNote": "Her gün yeni bir söz."
+  },
+  {
+   "id": "tool_qr",
+   "name": "QR Kod",
+   "description": "",
+   "kind": "TOOL",
+   "category": "other",
+   "layout": "t_qr",
+   "collections": [],
+   "sizes": [
+    "2x2",
+    "2x1",
+    "4x2"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#101114"
+   },
+   "tags": [],
+   "popularity": 39,
+   "isNew": false,
+   "liveNote": "QR kod cihazda üretilir."
+  },
+  {
+   "id": "tool_shortcut",
+   "name": "Kısayol",
+   "description": "",
+   "kind": "TOOL",
+   "category": "shortcut",
+   "layout": "t_shortcut",
+   "collections": [],
+   "sizes": [
+    "1x1",
+    "2x2"
+   ],
+   "style": {
+    "surface": "none",
+    "accent": "#4D8DFF"
+   },
+   "tags": [],
+   "popularity": 38,
+   "isNew": false,
+   "liveNote": "Dokununca seçtiğiniz uygulama/numara/site açılır."
+  },
+  {
+   "id": "tool_panel",
+   "name": "Hızlı Panel",
+   "description": "",
+   "kind": "TOOL",
+   "category": "shortcut",
+   "layout": "t_panel",
+   "collections": [],
+   "sizes": [
+    "4x1"
+   ],
+   "style": {
+    "surface": "glass",
+    "accent": "#4D8DFF"
+   },
+   "tags": [],
+   "popularity": 37,
+   "isNew": true,
+   "liveNote": "Zamanlayıcı, kronometre (saat uygulamanız destekliyorsa), alarmlar ve takvim kısayolları."
+  },
+  {
+   "id": "tool_currency",
+   "name": "Döviz Kurları",
+   "description": "",
+   "kind": "TOOL",
+   "category": "other",
+   "layout": "t_currency",
+   "collections": [],
+   "sizes": [
+    "4x2",
+    "2x2"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#101114",
+    "accent": "#2DE1C2"
+   },
+   "tags": [],
+   "popularity": 36,
+   "isNew": false,
+   "liveNote": "ECB günlük referans kurları; gerçek zamanlı değildir, kur tarihi widget'ta yazar. ~3 saatte bir yenilenir."
+  },
+  {
+   "id": "tool_rss",
+   "name": "RSS Haber Başlıkları",
+   "description": "",
+   "kind": "TOOL",
+   "category": "other",
+   "layout": "t_rss",
+   "collections": [],
+   "sizes": [
+    "4x2",
+    "4x3"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#101114",
+    "accent": "#FF8A3D"
+   },
+   "tags": [],
+   "popularity": 35,
+   "isNew": true,
+   "liveNote": "Akış ~1 saatte bir yenilenir; dokununca hemen yenilenir."
+  }
+ ]
+}

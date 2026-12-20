@@ -1,0 +1,404 @@
+{
+ "id": "system",
+ "name": "System Collection",
+ "description": "Pil, şarj, sıcaklık, RAM, depolama, Wi-Fi, Bluetooth ve ağ durumu. Root veya gereksiz izin yok.",
+ "version": 1,
+ "accent": "#2DE1C2",
+ "designs": [
+  {
+   "id": "sys_ring",
+   "name": "Pil Halkası",
+   "description": "",
+   "kind": "SYSTEM",
+   "category": "system",
+   "layout": "s_ring",
+   "collections": [
+    "featured"
+   ],
+   "sizes": [
+    "2x2",
+    "1x1"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#101114",
+    "accent": "#2DE1C2"
+   },
+   "tags": [],
+   "popularity": 65,
+   "isNew": false,
+   "liveNote": "Android widget'ların sürekli güncellenmesine izin vermediği için ~30 dakikada bir yenilenir; anlık değer için widget'a dokunun."
+  },
+  {
+   "id": "sys_bar",
+   "name": "Pil Çubuğu",
+   "description": "",
+   "kind": "SYSTEM",
+   "category": "system",
+   "layout": "s_bar",
+   "collections": [],
+   "sizes": [
+    "4x1",
+    "4x2"
+   ],
+   "style": {
+    "surface": "glass"
+   },
+   "tags": [],
+   "popularity": 64,
+   "isNew": false,
+   "liveNote": "Android widget'ların sürekli güncellenmesine izin vermediği için ~30 dakikada bir yenilenir; anlık değer için widget'a dokunun."
+  },
+  {
+   "id": "sys_big",
+   "name": "Büyük Yüzde",
+   "description": "",
+   "kind": "SYSTEM",
+   "category": "system",
+   "layout": "s_big",
+   "collections": [
+    "minimal"
+   ],
+   "sizes": [
+    "2x2",
+    "1x1"
+   ],
+   "style": {
+    "surface": "none"
+   },
+   "tags": [],
+   "popularity": 63,
+   "isNew": false,
+   "liveNote": "Android widget'ların sürekli güncellenmesine izin vermediği için ~30 dakikada bir yenilenir; anlık değer için widget'a dokunun."
+  },
+  {
+   "id": "sys_temp",
+   "name": "Pil Sıcaklığı",
+   "description": "",
+   "kind": "SYSTEM",
+   "category": "system",
+   "layout": "s_temp",
+   "collections": [],
+   "sizes": [
+    "2x2",
+    "2x1"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#101114"
+   },
+   "tags": [],
+   "popularity": 62,
+   "isNew": false,
+   "liveNote": "Android widget'ların sürekli güncellenmesine izin vermediği için ~30 dakikada bir yenilenir; anlık değer için widget'a dokunun."
+  },
+  {
+   "id": "sys_charging",
+   "name": "Şarj Durumu",
+   "description": "",
+   "kind": "SYSTEM",
+   "category": "system",
+   "layout": "s_charging",
+   "collections": [],
+   "sizes": [
+    "2x2",
+    "2x1"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#000000",
+    "accent": "#39FF88"
+   },
+   "tags": [],
+   "popularity": 61,
+   "isNew": false,
+   "liveNote": "Android widget'ların sürekli güncellenmesine izin vermediği için ~30 dakikada bir yenilenir; anlık değer için widget'a dokunun."
+  },
+  {
+   "id": "sys_cell",
+   "name": "Pil Hücresi",
+   "description": "",
+   "kind": "SYSTEM",
+   "category": "system",
+   "layout": "s_cell",
+   "collections": [],
+   "sizes": [
+    "2x2",
+    "2x1"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#101114",
+    "accent": "#39FF88"
+   },
+   "tags": [],
+   "popularity": 60,
+   "isNew": false,
+   "liveNote": "Android widget'ların sürekli güncellenmesine izin vermediği için ~30 dakikada bir yenilenir; anlık değer için widget'a dokunun."
+  },
+  {
+   "id": "sys_segments",
+   "name": "LED Segment Pil",
+   "description": "",
+   "kind": "SYSTEM",
+   "category": "system",
+   "layout": "s_segments",
+   "collections": [
+    "cyberpunk"
+   ],
+   "sizes": [
+    "4x1",
+    "4x2"
+   ],
+   "style": {
+    "surface": "led",
+    "bg": "#030A05",
+    "accent": "#39FF88"
+   },
+   "tags": [],
+   "popularity": 59,
+   "isNew": false,
+   "liveNote": "Android widget'ların sürekli güncellenmesine izin vermediği için ~30 dakikada bir yenilenir; anlık değer için widget'a dokunun."
+  },
+  {
+   "id": "sys_pixel",
+   "name": "8-bit Pil",
+   "description": "",
+   "kind": "SYSTEM",
+   "category": "system",
+   "layout": "s_pixel",
+   "collections": [
+    "retro"
+   ],
+   "sizes": [
+    "2x1",
+    "2x2"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#141414",
+    "accent": "#39FF88"
+   },
+   "tags": [],
+   "popularity": 58,
+   "isNew": true,
+   "liveNote": "Android widget'ların sürekli güncellenmesine izin vermediği için ~30 dakikada bir yenilenir; anlık değer için widget'a dokunun."
+  },
+  {
+   "id": "sys_ram",
+   "name": "RAM",
+   "description": "",
+   "kind": "SYSTEM",
+   "category": "system",
+   "layout": "s_ram",
+   "collections": [],
+   "sizes": [
+    "2x2",
+    "2x1"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#101114",
+    "accent": "#8B5CF6"
+   },
+   "tags": [],
+   "popularity": 57,
+   "isNew": false,
+   "liveNote": "Android widget'ların sürekli güncellenmesine izin vermediği için ~30 dakikada bir yenilenir; anlık değer için widget'a dokunun."
+  },
+  {
+   "id": "sys_storage",
+   "name": "Depolama",
+   "description": "",
+   "kind": "SYSTEM",
+   "category": "system",
+   "layout": "s_storage",
+   "collections": [],
+   "sizes": [
+    "4x1",
+    "4x2"
+   ],
+   "style": {
+    "surface": "glass",
+    "accent": "#4D8DFF"
+   },
+   "tags": [],
+   "popularity": 56,
+   "isNew": false,
+   "liveNote": "Android widget'ların sürekli güncellenmesine izin vermediği için ~30 dakikada bir yenilenir; anlık değer için widget'a dokunun."
+  },
+  {
+   "id": "sys_free",
+   "name": "Boş Alan",
+   "description": "",
+   "kind": "SYSTEM",
+   "category": "system",
+   "layout": "s_free",
+   "collections": [],
+   "sizes": [
+    "2x2",
+    "2x1"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#101114",
+    "accent": "#2DE1C2"
+   },
+   "tags": [],
+   "popularity": 55,
+   "isNew": false,
+   "liveNote": "Android widget'ların sürekli güncellenmesine izin vermediği için ~30 dakikada bir yenilenir; anlık değer için widget'a dokunun."
+  },
+  {
+   "id": "sys_device",
+   "name": "Telefon Bilgisi",
+   "description": "",
+   "kind": "SYSTEM",
+   "category": "system",
+   "layout": "s_device",
+   "collections": [],
+   "sizes": [
+    "4x2"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#101114"
+   },
+   "tags": [],
+   "popularity": 54,
+   "isNew": false,
+   "liveNote": "Android widget'ların sürekli güncellenmesine izin vermediği için ~30 dakikada bir yenilenir; anlık değer için widget'a dokunun."
+  },
+  {
+   "id": "sys_wifi",
+   "name": "Wi-Fi Durumu",
+   "description": "",
+   "kind": "SYSTEM",
+   "category": "system",
+   "layout": "s_wifi",
+   "collections": [],
+   "sizes": [
+    "2x2",
+    "2x1"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#101114",
+    "accent": "#4D8DFF"
+   },
+   "tags": [],
+   "popularity": 53,
+   "isNew": false,
+   "liveNote": "Android widget'ların sürekli güncellenmesine izin vermediği için ~30 dakikada bir yenilenir; anlık değer için widget'a dokunun."
+  },
+  {
+   "id": "sys_bluetooth",
+   "name": "Bluetooth Durumu",
+   "description": "",
+   "kind": "SYSTEM",
+   "category": "system",
+   "layout": "s_bluetooth",
+   "collections": [],
+   "sizes": [
+    "2x2",
+    "2x1"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#101114",
+    "accent": "#4D8DFF"
+   },
+   "tags": [],
+   "popularity": 52,
+   "isNew": false,
+   "liveNote": "Android widget'ların sürekli güncellenmesine izin vermediği için ~30 dakikada bir yenilenir; anlık değer için widget'a dokunun."
+  },
+  {
+   "id": "sys_network",
+   "name": "Ağ Durumu",
+   "description": "",
+   "kind": "SYSTEM",
+   "category": "system",
+   "layout": "s_network",
+   "collections": [],
+   "sizes": [
+    "2x2",
+    "2x1"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#101114",
+    "accent": "#2DE1C2"
+   },
+   "tags": [],
+   "popularity": 51,
+   "isNew": false,
+   "liveNote": "Android widget'ların sürekli güncellenmesine izin vermediği için ~30 dakikada bir yenilenir; anlık değer için widget'a dokunun."
+  },
+  {
+   "id": "sys_dashboard",
+   "name": "Sistem Paneli",
+   "description": "",
+   "kind": "SYSTEM",
+   "category": "system",
+   "layout": "s_dashboard",
+   "collections": [
+    "featured"
+   ],
+   "sizes": [
+    "4x2"
+   ],
+   "style": {
+    "surface": "glass"
+   },
+   "tags": [],
+   "popularity": 50,
+   "isNew": false,
+   "liveNote": "Android widget'ların sürekli güncellenmesine izin vermediği için ~30 dakikada bir yenilenir; anlık değer için widget'a dokunun."
+  },
+  {
+   "id": "sys_usage",
+   "name": "Cihaz Kullanım Paneli",
+   "description": "",
+   "kind": "SYSTEM",
+   "category": "system",
+   "layout": "s_usage",
+   "collections": [],
+   "sizes": [
+    "4x2",
+    "4x3"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#0E1015",
+    "accent": "#4D8DFF"
+   },
+   "tags": [],
+   "popularity": 49,
+   "isNew": false,
+   "liveNote": "Android widget'ların sürekli güncellenmesine izin vermediği için ~30 dakikada bir yenilenir; anlık değer için widget'a dokunun."
+  },
+  {
+   "id": "sys_dual_ring",
+   "name": "Üçlü Halka",
+   "description": "",
+   "kind": "SYSTEM",
+   "category": "system",
+   "layout": "s_dual_ring",
+   "collections": [
+    "3d"
+   ],
+   "sizes": [
+    "2x2",
+    "2x1"
+   ],
+   "style": {
+    "surface": "none"
+   },
+   "tags": [],
+   "popularity": 48,
+   "isNew": true,
+   "liveNote": "Android widget'ların sürekli güncellenmesine izin vermediği için ~30 dakikada bir yenilenir; anlık değer için widget'a dokunun."
+  }
+ ]
+}

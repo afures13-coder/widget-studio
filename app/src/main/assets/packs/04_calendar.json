@@ -1,0 +1,313 @@
+{
+ "id": "calendar",
+ "name": "Calendar Collection",
+ "description": "Aylık/haftalık takvim, ajanda, etkinlikler, Türkiye resmî tatilleri ve özel günler.",
+ "version": 1,
+ "accent": "#FF5C7A",
+ "designs": [
+  {
+   "id": "cal_month",
+   "name": "Aylık Takvim",
+   "description": "",
+   "kind": "CALENDAR",
+   "category": "calendar",
+   "layout": "c_month",
+   "collections": [
+    "featured"
+   ],
+   "sizes": [
+    "4x3",
+    "4x4"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#101114",
+    "accent": "#4D8DFF"
+   },
+   "tags": [],
+   "popularity": 70,
+   "isNew": false,
+   "liveNote": "Gün değişiminde ve yaklaşık 30 dakikada bir yeniden çizilir. Dokununca takvim uygulaması açılır."
+  },
+  {
+   "id": "cal_month_mini",
+   "name": "Mini Ay",
+   "description": "",
+   "kind": "CALENDAR",
+   "category": "calendar",
+   "layout": "c_month_mini",
+   "collections": [
+    "minimal"
+   ],
+   "sizes": [
+    "2x2"
+   ],
+   "style": {
+    "surface": "glass",
+    "accent": "#FF5C7A"
+   },
+   "tags": [],
+   "popularity": 69,
+   "isNew": false,
+   "liveNote": "Gün değişiminde ve yaklaşık 30 dakikada bir yeniden çizilir. Dokununca takvim uygulaması açılır."
+  },
+  {
+   "id": "cal_week",
+   "name": "Haftalık Takvim",
+   "description": "",
+   "kind": "CALENDAR",
+   "category": "calendar",
+   "layout": "c_week",
+   "collections": [],
+   "sizes": [
+    "4x1",
+    "4x2"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#101114",
+    "accent": "#8B5CF6"
+   },
+   "tags": [],
+   "popularity": 68,
+   "isNew": false,
+   "liveNote": "Gün değişiminde ve yaklaşık 30 dakikada bir yeniden çizilir. Dokununca takvim uygulaması açılır."
+  },
+  {
+   "id": "cal_agenda",
+   "name": "Günlük Ajanda",
+   "description": "",
+   "kind": "CALENDAR",
+   "category": "calendar",
+   "layout": "c_agenda",
+   "collections": [],
+   "sizes": [
+    "4x2",
+    "4x3"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#101114"
+   },
+   "tags": [],
+   "popularity": 67,
+   "isNew": false,
+   "liveNote": "Gün değişiminde ve yaklaşık 30 dakikada bir yeniden çizilir. Dokununca takvim uygulaması açılır."
+  },
+  {
+   "id": "cal_events",
+   "name": "Etkinlik Kartları",
+   "description": "",
+   "kind": "CALENDAR",
+   "category": "calendar",
+   "layout": "c_events",
+   "collections": [],
+   "sizes": [
+    "4x3",
+    "4x4"
+   ],
+   "style": {
+    "surface": "glass"
+   },
+   "tags": [],
+   "popularity": 66,
+   "isNew": false,
+   "liveNote": "Gün değişiminde ve yaklaşık 30 dakikada bir yeniden çizilir. Dokununca takvim uygulaması açılır."
+  },
+  {
+   "id": "cal_timeline",
+   "name": "Zaman Çizelgesi",
+   "description": "",
+   "kind": "CALENDAR",
+   "category": "calendar",
+   "layout": "c_timeline",
+   "collections": [],
+   "sizes": [
+    "4x3"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#0E1015",
+    "accent": "#2DE1C2"
+   },
+   "tags": [],
+   "popularity": 65,
+   "isNew": true,
+   "liveNote": "Gün değişiminde ve yaklaşık 30 dakikada bir yeniden çizilir. Dokununca takvim uygulaması açılır."
+  },
+  {
+   "id": "cal_bigdate",
+   "name": "Büyük Tarih",
+   "description": "",
+   "kind": "CALENDAR",
+   "category": "calendar",
+   "layout": "c_bigdate",
+   "collections": [],
+   "sizes": [
+    "4x2"
+   ],
+   "style": {
+    "surface": "none",
+    "accent": "#FFC24D"
+   },
+   "tags": [],
+   "popularity": 64,
+   "isNew": false,
+   "liveNote": "Gün değişiminde ve yaklaşık 30 dakikada bir yeniden çizilir. Dokununca takvim uygulaması açılır."
+  },
+  {
+   "id": "cal_minimal",
+   "name": "Minimal Tarih",
+   "description": "",
+   "kind": "CALENDAR",
+   "category": "calendar",
+   "layout": "c_minimal",
+   "collections": [
+    "minimal"
+   ],
+   "sizes": [
+    "4x2",
+    "2x2"
+   ],
+   "style": {
+    "surface": "none",
+    "accent": "#4D8DFF"
+   },
+   "tags": [],
+   "popularity": 63,
+   "isNew": false,
+   "liveNote": "Gün değişiminde ve yaklaşık 30 dakikada bir yeniden çizilir. Dokununca takvim uygulaması açılır."
+  },
+  {
+   "id": "cal_tearoff",
+   "name": "Yaprak Takvim",
+   "description": "",
+   "kind": "CALENDAR",
+   "category": "calendar",
+   "layout": "c_tearoff",
+   "collections": [
+    "retro"
+   ],
+   "sizes": [
+    "2x2",
+    "3x2"
+   ],
+   "style": {
+    "surface": "none",
+    "radius": 16
+   },
+   "tags": [],
+   "popularity": 62,
+   "isNew": false,
+   "liveNote": "Gün değişiminde ve yaklaşık 30 dakikada bir yeniden çizilir. Dokununca takvim uygulaması açılır."
+  },
+  {
+   "id": "cal_holidays",
+   "name": "Resmî Tatiller",
+   "description": "",
+   "kind": "CALENDAR",
+   "category": "calendar",
+   "layout": "c_holidays",
+   "collections": [],
+   "sizes": [
+    "4x2"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#101114",
+    "accent": "#FF5C7A"
+   },
+   "tags": [],
+   "popularity": 61,
+   "isNew": false,
+   "liveNote": "Gün değişiminde ve yaklaşık 30 dakikada bir yeniden çizilir. Dokununca takvim uygulaması açılır."
+  },
+  {
+   "id": "cal_special",
+   "name": "Özel Günler",
+   "description": "",
+   "kind": "CALENDAR",
+   "category": "calendar",
+   "layout": "c_special",
+   "collections": [],
+   "sizes": [
+    "4x2"
+   ],
+   "style": {
+    "surface": "gradient",
+    "bg": "#3B1F2B",
+    "bg2": "#101114",
+    "accent": "#FF8AB3"
+   },
+   "tags": [],
+   "popularity": 60,
+   "isNew": false,
+   "liveNote": "Gün değişiminde ve yaklaşık 30 dakikada bir yeniden çizilir. Dokununca takvim uygulaması açılır."
+  },
+  {
+   "id": "cal_year_progress",
+   "name": "Yıl İlerlemesi",
+   "description": "",
+   "kind": "CALENDAR",
+   "category": "calendar",
+   "layout": "c_year_progress",
+   "collections": [],
+   "sizes": [
+    "4x2"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#101114",
+    "accent": "#2DE1C2"
+   },
+   "tags": [],
+   "popularity": 59,
+   "isNew": false,
+   "liveNote": "Gün değişiminde ve yaklaşık 30 dakikada bir yeniden çizilir. Dokununca takvim uygulaması açılır."
+  },
+  {
+   "id": "cal_split",
+   "name": "Tarih + Ay",
+   "description": "",
+   "kind": "CALENDAR",
+   "category": "calendar",
+   "layout": "c_split",
+   "collections": [
+    "featured"
+   ],
+   "sizes": [
+    "4x2"
+   ],
+   "style": {
+    "surface": "glass",
+    "accent": "#4D8DFF"
+   },
+   "tags": [],
+   "popularity": 58,
+   "isNew": true,
+   "liveNote": "Gün değişiminde ve yaklaşık 30 dakikada bir yeniden çizilir. Dokununca takvim uygulaması açılır."
+  },
+  {
+   "id": "cal_live",
+   "name": "Dijital Takvim",
+   "description": "",
+   "kind": "CALENDAR",
+   "category": "calendar",
+   "layout": "c_live",
+   "collections": [],
+   "sizes": [
+    "2x2",
+    "2x1"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#000000",
+    "accent": "#FF5C7A"
+   },
+   "tags": [],
+   "popularity": 57,
+   "isNew": false,
+   "liveNote": "Tarih Android TextClock ile sistem tarafından canlı güncellenir."
+  }
+ ]
+}

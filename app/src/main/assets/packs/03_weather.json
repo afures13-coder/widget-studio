@@ -1,0 +1,520 @@
+{
+ "id": "weather",
+ "name": "Weather Collection",
+ "description": "Open-Meteo destekli saatlik/günlük tahmin, UV, nem, rüzgâr, hava kalitesi ve daha fazlası.",
+ "version": 1,
+ "accent": "#5AC8FA",
+ "designs": [
+  {
+   "id": "wx_large",
+   "name": "Large Temperature",
+   "description": "",
+   "kind": "WEATHER",
+   "category": "weather",
+   "layout": "w_large",
+   "collections": [
+    "minimal"
+   ],
+   "sizes": [
+    "4x2",
+    "4x3",
+    "2x2"
+   ],
+   "style": {
+    "surface": "none",
+    "font": "thin"
+   },
+   "tags": [],
+   "popularity": 75,
+   "isNew": false,
+   "liveNote": "Open-Meteo verisi seçtiğiniz aralıkla yenilenir. İnternet yoksa son veri, yaşı belirtilerek gösterilir. Dokununca hava ekranı açılır."
+  },
+  {
+   "id": "wx_minimal",
+   "name": "Minimal Weather",
+   "description": "",
+   "kind": "WEATHER",
+   "category": "weather",
+   "layout": "w_minimal",
+   "collections": [
+    "minimal"
+   ],
+   "sizes": [
+    "4x2",
+    "4x3",
+    "2x2"
+   ],
+   "style": {
+    "surface": "none"
+   },
+   "tags": [],
+   "popularity": 74,
+   "isNew": false,
+   "liveNote": "Open-Meteo verisi seçtiğiniz aralıkla yenilenir. İnternet yoksa son veri, yaşı belirtilerek gösterilir. Dokununca hava ekranı açılır."
+  },
+  {
+   "id": "wx_glass",
+   "name": "Glass Weather",
+   "description": "",
+   "kind": "WEATHER",
+   "category": "weather",
+   "layout": "w_glass",
+   "collections": [
+    "featured"
+   ],
+   "sizes": [
+    "4x2",
+    "4x3",
+    "2x2"
+   ],
+   "style": {
+    "surface": "glass"
+   },
+   "tags": [],
+   "popularity": 73,
+   "isNew": false,
+   "liveNote": "Open-Meteo verisi seçtiğiniz aralıkla yenilenir. İnternet yoksa son veri, yaşı belirtilerek gösterilir. Dokununca hava ekranı açılır."
+  },
+  {
+   "id": "wx_hourly",
+   "name": "Hourly Weather",
+   "description": "",
+   "kind": "WEATHER",
+   "category": "weather",
+   "layout": "w_hourly",
+   "collections": [],
+   "sizes": [
+    "4x2",
+    "4x3",
+    "2x2"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#101114"
+   },
+   "tags": [],
+   "popularity": 72,
+   "isNew": false,
+   "liveNote": "Open-Meteo verisi seçtiğiniz aralıkla yenilenir. İnternet yoksa son veri, yaşı belirtilerek gösterilir. Dokununca hava ekranı açılır."
+  },
+  {
+   "id": "wx_daily_list",
+   "name": "Daily Forecast",
+   "description": "",
+   "kind": "WEATHER",
+   "category": "weather",
+   "layout": "w_daily_list",
+   "collections": [],
+   "sizes": [
+    "4x3",
+    "4x4",
+    "2x2"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#101114"
+   },
+   "tags": [],
+   "popularity": 71,
+   "isNew": false,
+   "liveNote": "Open-Meteo verisi seçtiğiniz aralıkla yenilenir. İnternet yoksa son veri, yaşı belirtilerek gösterilir. Dokununca hava ekranı açılır."
+  },
+  {
+   "id": "wx_5day",
+   "name": "5 Day Forecast",
+   "description": "",
+   "kind": "WEATHER",
+   "category": "weather",
+   "layout": "w_5day",
+   "collections": [
+    "featured"
+   ],
+   "sizes": [
+    "4x2",
+    "4x3",
+    "2x2"
+   ],
+   "style": {
+    "surface": "gradient",
+    "bg": "#1F3A8A",
+    "bg2": "#0B1020"
+   },
+   "tags": [],
+   "popularity": 70,
+   "isNew": false,
+   "liveNote": "Open-Meteo verisi seçtiğiniz aralıkla yenilenir. İnternet yoksa son veri, yaşı belirtilerek gösterilir. Dokununca hava ekranı açılır."
+  },
+  {
+   "id": "wx_7day",
+   "name": "7 Day Forecast",
+   "description": "",
+   "kind": "WEATHER",
+   "category": "weather",
+   "layout": "w_7day",
+   "collections": [],
+   "sizes": [
+    "4x2",
+    "4x3",
+    "2x2"
+   ],
+   "style": {
+    "surface": "glass"
+   },
+   "tags": [],
+   "popularity": 69,
+   "isNew": false,
+   "liveNote": "Open-Meteo verisi seçtiğiniz aralıkla yenilenir. İnternet yoksa son veri, yaşı belirtilerek gösterilir. Dokununca hava ekranı açılır."
+  },
+  {
+   "id": "wx_dashboard",
+   "name": "Weather Dashboard",
+   "description": "",
+   "kind": "WEATHER",
+   "category": "weather",
+   "layout": "w_dashboard",
+   "collections": [
+    "featured"
+   ],
+   "sizes": [
+    "4x2",
+    "4x3",
+    "2x2"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#0E1015",
+    "accent": "#2DE1C2"
+   },
+   "tags": [],
+   "popularity": 68,
+   "isNew": false,
+   "liveNote": "Open-Meteo verisi seçtiğiniz aralıkla yenilenir. İnternet yoksa son veri, yaşı belirtilerek gösterilir. Dokununca hava ekranı açılır."
+  },
+  {
+   "id": "wx_sun",
+   "name": "Sunrise / Sunset",
+   "description": "",
+   "kind": "WEATHER",
+   "category": "weather",
+   "layout": "w_sun",
+   "collections": [],
+   "sizes": [
+    "4x2",
+    "2x2"
+   ],
+   "style": {
+    "surface": "vgradient",
+    "bg": "#1B2A4A",
+    "bg2": "#3B1F2B",
+    "accent": "#FFC24D"
+   },
+   "tags": [],
+   "popularity": 67,
+   "isNew": false,
+   "liveNote": "Open-Meteo verisi seçtiğiniz aralıkla yenilenir. İnternet yoksa son veri, yaşı belirtilerek gösterilir. Dokununca hava ekranı açılır."
+  },
+  {
+   "id": "wx_uv",
+   "name": "UV Index",
+   "description": "",
+   "kind": "WEATHER",
+   "category": "weather",
+   "layout": "w_uv",
+   "collections": [],
+   "sizes": [
+    "2x2"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#101114"
+   },
+   "tags": [],
+   "popularity": 66,
+   "isNew": false,
+   "liveNote": "Open-Meteo verisi seçtiğiniz aralıkla yenilenir. İnternet yoksa son veri, yaşı belirtilerek gösterilir. Dokununca hava ekranı açılır."
+  },
+  {
+   "id": "wx_humidity",
+   "name": "Humidity",
+   "description": "",
+   "kind": "WEATHER",
+   "category": "weather",
+   "layout": "w_humidity",
+   "collections": [],
+   "sizes": [
+    "2x2"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#0B1620",
+    "accent": "#5AC8FA"
+   },
+   "tags": [],
+   "popularity": 65,
+   "isNew": false,
+   "liveNote": "Open-Meteo verisi seçtiğiniz aralıkla yenilenir. İnternet yoksa son veri, yaşı belirtilerek gösterilir. Dokununca hava ekranı açılır."
+  },
+  {
+   "id": "wx_wind",
+   "name": "Wind",
+   "description": "",
+   "kind": "WEATHER",
+   "category": "weather",
+   "layout": "w_wind",
+   "collections": [],
+   "sizes": [
+    "2x2"
+   ],
+   "style": {
+    "surface": "glass",
+    "accent": "#2DE1C2"
+   },
+   "tags": [],
+   "popularity": 64,
+   "isNew": false,
+   "liveNote": "Open-Meteo verisi seçtiğiniz aralıkla yenilenir. İnternet yoksa son veri, yaşı belirtilerek gösterilir. Dokununca hava ekranı açılır."
+  },
+  {
+   "id": "wx_rain",
+   "name": "Rain Probability",
+   "description": "",
+   "kind": "WEATHER",
+   "category": "weather",
+   "layout": "w_rain",
+   "collections": [],
+   "sizes": [
+    "4x2",
+    "4x3",
+    "2x2"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#0B1020",
+    "accent": "#5A9BFF"
+   },
+   "tags": [],
+   "popularity": 63,
+   "isNew": false,
+   "liveNote": "Open-Meteo verisi seçtiğiniz aralıkla yenilenir. İnternet yoksa son veri, yaşı belirtilerek gösterilir. Dokununca hava ekranı açılır."
+  },
+  {
+   "id": "wx_aqi",
+   "name": "Air Quality",
+   "description": "",
+   "kind": "WEATHER",
+   "category": "weather",
+   "layout": "w_aqi",
+   "collections": [],
+   "sizes": [
+    "2x2"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#101114"
+   },
+   "tags": [],
+   "popularity": 62,
+   "isNew": false,
+   "liveNote": "Open-Meteo verisi seçtiğiniz aralıkla yenilenir. İnternet yoksa son veri, yaşı belirtilerek gösterilir. Dokununca hava ekranı açılır."
+  },
+  {
+   "id": "wx_feels",
+   "name": "Feels Like",
+   "description": "",
+   "kind": "WEATHER",
+   "category": "weather",
+   "layout": "w_feels",
+   "collections": [
+    "minimal"
+   ],
+   "sizes": [
+    "2x2"
+   ],
+   "style": {
+    "surface": "none"
+   },
+   "tags": [],
+   "popularity": 61,
+   "isNew": false,
+   "liveNote": "Open-Meteo verisi seçtiğiniz aralıkla yenilenir. İnternet yoksa son veri, yaşı belirtilerek gösterilir. Dokununca hava ekranı açılır."
+  },
+  {
+   "id": "wx_graph",
+   "name": "Temperature Graph",
+   "description": "",
+   "kind": "WEATHER",
+   "category": "weather",
+   "layout": "w_graph",
+   "collections": [],
+   "sizes": [
+    "4x2",
+    "4x3",
+    "2x2"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#0E1015",
+    "accent": "#FF8A3D"
+   },
+   "tags": [],
+   "popularity": 60,
+   "isNew": true,
+   "liveNote": "Open-Meteo verisi seçtiğiniz aralıkla yenilenir. İnternet yoksa son veri, yaşı belirtilerek gösterilir. Dokununca hava ekranı açılır."
+  },
+  {
+   "id": "wx_pill",
+   "name": "Weather Pill",
+   "description": "",
+   "kind": "WEATHER",
+   "category": "weather",
+   "layout": "w_pill",
+   "collections": [
+    "minimal"
+   ],
+   "sizes": [
+    "2x1",
+    "1x1"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#17191E",
+    "radius": 40
+   },
+   "tags": [],
+   "popularity": 59,
+   "isNew": false,
+   "liveNote": "Open-Meteo verisi seçtiğiniz aralıkla yenilenir. İnternet yoksa son veri, yaşı belirtilerek gösterilir. Dokununca hava ekranı açılır."
+  },
+  {
+   "id": "wx_icon",
+   "name": "Weather Icon",
+   "description": "",
+   "kind": "WEATHER",
+   "category": "weather",
+   "layout": "w_icon",
+   "collections": [],
+   "sizes": [
+    "2x2",
+    "1x1"
+   ],
+   "style": {
+    "surface": "none"
+   },
+   "tags": [],
+   "popularity": 58,
+   "isNew": false,
+   "liveNote": "Open-Meteo verisi seçtiğiniz aralıkla yenilenir. İnternet yoksa son veri, yaşı belirtilerek gösterilir. Dokununca hava ekranı açılır."
+  },
+  {
+   "id": "wx_poster",
+   "name": "Weather Poster",
+   "description": "",
+   "kind": "WEATHER",
+   "category": "weather",
+   "layout": "w_poster",
+   "collections": [],
+   "sizes": [
+    "4x2",
+    "4x3",
+    "2x2"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#0A0A0A",
+    "accent": "#FFC24D"
+   },
+   "tags": [],
+   "popularity": 57,
+   "isNew": true,
+   "liveNote": "Open-Meteo verisi seçtiğiniz aralıkla yenilenir. İnternet yoksa son veri, yaşı belirtilerek gösterilir. Dokununca hava ekranı açılır."
+  },
+  {
+   "id": "wx_split",
+   "name": "Today / Tomorrow",
+   "description": "",
+   "kind": "WEATHER",
+   "category": "weather",
+   "layout": "w_split",
+   "collections": [],
+   "sizes": [
+    "4x2",
+    "4x3",
+    "2x2"
+   ],
+   "style": {
+    "surface": "glass"
+   },
+   "tags": [],
+   "popularity": 56,
+   "isNew": true,
+   "liveNote": "Open-Meteo verisi seçtiğiniz aralıkla yenilenir. İnternet yoksa son veri, yaşı belirtilerek gösterilir. Dokununca hava ekranı açılır."
+  },
+  {
+   "id": "wx_ticker",
+   "name": "Weather Ticker",
+   "description": "",
+   "kind": "WEATHER",
+   "category": "weather",
+   "layout": "w_ticker",
+   "collections": [],
+   "sizes": [
+    "4x1"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#101114",
+    "radius": 30
+   },
+   "tags": [],
+   "popularity": 55,
+   "isNew": false,
+   "liveNote": "Open-Meteo verisi seçtiğiniz aralıkla yenilenir. İnternet yoksa son veri, yaşı belirtilerek gösterilir. Dokununca hava ekranı açılır."
+  },
+  {
+   "id": "wx_neon_hourly",
+   "name": "Neon Hourly",
+   "description": "Neon çizgisel ikonlar.",
+   "kind": "WEATHER",
+   "category": "weather",
+   "layout": "w_hourly",
+   "collections": [
+    "cyberpunk"
+   ],
+   "sizes": [
+    "4x2"
+   ],
+   "style": {
+    "surface": "neon",
+    "bg": "#05050A",
+    "accent": "#00E5FF"
+   },
+   "tags": [],
+   "popularity": 40,
+   "isNew": false,
+   "liveNote": "Open-Meteo verisi seçtiğiniz aralıkla yenilenir. İnternet yoksa son veri, yaşı belirtilerek gösterilir. Dokununca hava ekranı açılır."
+  },
+  {
+   "id": "wx_3d_card",
+   "name": "3D Weather Card",
+   "description": "Kabartmalı kart üzerinde HTC tarzı ikon.",
+   "kind": "WEATHER",
+   "category": "weather",
+   "layout": "w_htc",
+   "collections": [
+    "3d"
+   ],
+   "sizes": [
+    "4x2"
+   ],
+   "style": {
+    "surface": "bevel3d",
+    "bg": "#2B3550",
+    "bg2": "#0C1222"
+   },
+   "tags": [],
+   "popularity": 45,
+   "isNew": false,
+   "liveNote": "Open-Meteo verisi seçtiğiniz aralıkla yenilenir. İnternet yoksa son veri, yaşı belirtilerek gösterilir. Dokununca hava ekranı açılır."
+  }
+ ]
+}

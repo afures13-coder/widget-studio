@@ -1,0 +1,272 @@
+{
+ "id": "media",
+ "name": "Music & Media",
+ "description": "MediaSession üzerinden çalan parça, kapak ve oynatma kontrolleri.",
+ "version": 1,
+ "accent": "#8B5CF6",
+ "designs": [
+  {
+   "id": "mus_minimal",
+   "name": "Minimal Music",
+   "description": "",
+   "kind": "MUSIC",
+   "category": "music",
+   "layout": "m_minimal",
+   "collections": [],
+   "sizes": [
+    "4x2",
+    "4x1"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#101114"
+   },
+   "tags": [],
+   "popularity": 60,
+   "isNew": false,
+   "liveNote": "Bildirim erişimi verildiğinde çalan parça ve oynatma durumu değiştikçe anında güncellenir. Kontroller aktif medya oturumuna gönderilir."
+  },
+  {
+   "id": "mus_retro",
+   "name": "Retro Player",
+   "description": "",
+   "kind": "MUSIC",
+   "category": "music",
+   "layout": "m_retro",
+   "collections": [
+    "retro"
+   ],
+   "sizes": [
+    "4x2",
+    "4x3"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#1E1A16",
+    "radius": 18
+   },
+   "tags": [],
+   "popularity": 59,
+   "isNew": false,
+   "liveNote": "Bildirim erişimi verildiğinde çalan parça ve oynatma durumu değiştikçe anında güncellenir. Kontroller aktif medya oturumuna gönderilir."
+  },
+  {
+   "id": "mus_premium",
+   "name": "Premium Music",
+   "description": "",
+   "kind": "MUSIC",
+   "category": "music",
+   "layout": "m_premium",
+   "collections": [],
+   "sizes": [
+    "4x2",
+    "4x1"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#101114"
+   },
+   "tags": [],
+   "popularity": 58,
+   "isNew": false,
+   "liveNote": "Bildirim erişimi verildiğinde çalan parça ve oynatma durumu değiştikçe anında güncellenir. Kontroller aktif medya oturumuna gönderilir."
+  },
+  {
+   "id": "mus_album",
+   "name": "Album Art",
+   "description": "",
+   "kind": "MUSIC",
+   "category": "music",
+   "layout": "m_album",
+   "collections": [],
+   "sizes": [
+    "2x2",
+    "4x4"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#101114"
+   },
+   "tags": [],
+   "popularity": 57,
+   "isNew": false,
+   "liveNote": "Bildirim erişimi verildiğinde çalan parça ve oynatma durumu değiştikçe anında güncellenir. Kontroller aktif medya oturumuna gönderilir."
+  },
+  {
+   "id": "mus_control",
+   "name": "Music Control",
+   "description": "",
+   "kind": "MUSIC",
+   "category": "music",
+   "layout": "m_control",
+   "collections": [],
+   "sizes": [
+    "4x1"
+   ],
+   "style": {
+    "surface": "glass",
+    "radius": 30
+   },
+   "tags": [],
+   "popularity": 56,
+   "isNew": false,
+   "liveNote": "Bildirim erişimi verildiğinde çalan parça ve oynatma durumu değiştikçe anında güncellenir. Kontroller aktif medya oturumuna gönderilir."
+  },
+  {
+   "id": "mus_dark",
+   "name": "Dark Player",
+   "description": "",
+   "kind": "MUSIC",
+   "category": "music",
+   "layout": "m_dark",
+   "collections": [],
+   "sizes": [
+    "4x2",
+    "4x1"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#000000",
+    "border": "#22252B"
+   },
+   "tags": [],
+   "popularity": 55,
+   "isNew": false,
+   "liveNote": "Bildirim erişimi verildiğinde çalan parça ve oynatma durumu değiştikçe anında güncellenir. Kontroller aktif medya oturumuna gönderilir."
+  },
+  {
+   "id": "mus_glass",
+   "name": "Glass Player",
+   "description": "",
+   "kind": "MUSIC",
+   "category": "music",
+   "layout": "m_glass",
+   "collections": [],
+   "sizes": [
+    "4x2",
+    "4x1"
+   ],
+   "style": {
+    "surface": "glass"
+   },
+   "tags": [],
+   "popularity": 54,
+   "isNew": false,
+   "liveNote": "Bildirim erişimi verildiğinde çalan parça ve oynatma durumu değiştikçe anında güncellenir. Kontroller aktif medya oturumuna gönderilir."
+  },
+  {
+   "id": "mus_neon",
+   "name": "Neon Player",
+   "description": "",
+   "kind": "MUSIC",
+   "category": "music",
+   "layout": "m_neon",
+   "collections": [
+    "cyberpunk"
+   ],
+   "sizes": [
+    "4x2",
+    "4x1"
+   ],
+   "style": {
+    "surface": "neon",
+    "bg": "#05040B",
+    "accent": "#FF2E88"
+   },
+   "tags": [],
+   "popularity": 53,
+   "isNew": false,
+   "liveNote": "Bildirim erişimi verildiğinde çalan parça ve oynatma durumu değiştikçe anında güncellenir. Kontroller aktif medya oturumuna gönderilir."
+  },
+  {
+   "id": "mus_compact",
+   "name": "Compact Player",
+   "description": "",
+   "kind": "MUSIC",
+   "category": "music",
+   "layout": "m_compact",
+   "collections": [],
+   "sizes": [
+    "4x1",
+    "2x1"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#17191E",
+    "radius": 40
+   },
+   "tags": [],
+   "popularity": 52,
+   "isNew": false,
+   "liveNote": "Bildirim erişimi verildiğinde çalan parça ve oynatma durumu değiştikçe anında güncellenir. Kontroller aktif medya oturumuna gönderilir."
+  },
+  {
+   "id": "mus_vinyl",
+   "name": "Vinyl Player",
+   "description": "",
+   "kind": "MUSIC",
+   "category": "music",
+   "layout": "m_vinyl",
+   "collections": [
+    "retro"
+   ],
+   "sizes": [
+    "4x2",
+    "4x1"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#1A1714",
+    "accent": "#E2BE6E"
+   },
+   "tags": [],
+   "popularity": 51,
+   "isNew": true,
+   "liveNote": "Bildirim erişimi verildiğinde çalan parça ve oynatma durumu değiştikçe anında güncellenir. Kontroller aktif medya oturumuna gönderilir."
+  },
+  {
+   "id": "mus_wave",
+   "name": "Wave Player",
+   "description": "",
+   "kind": "MUSIC",
+   "category": "music",
+   "layout": "m_wave",
+   "collections": [],
+   "sizes": [
+    "4x2",
+    "4x1"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#0B0A16",
+    "accent": "#8B5CF6"
+   },
+   "tags": [],
+   "popularity": 50,
+   "isNew": true,
+   "liveNote": "Bildirim erişimi verildiğinde çalan parça ve oynatma durumu değiştikçe anında güncellenir. Kontroller aktif medya oturumuna gönderilir."
+  },
+  {
+   "id": "mus_card",
+   "name": "Card Player",
+   "description": "",
+   "kind": "MUSIC",
+   "category": "music",
+   "layout": "m_card",
+   "collections": [],
+   "sizes": [
+    "4x2",
+    "4x1"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#101114",
+    "accent": "#2DE1C2"
+   },
+   "tags": [],
+   "popularity": 49,
+   "isNew": false,
+   "liveNote": "Bildirim erişimi verildiğinde çalan parça ve oynatma durumu değiştikçe anında güncellenir. Kontroller aktif medya oturumuna gönderilir."
+  }
+ ]
+}
