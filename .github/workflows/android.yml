@@ -1,0 +1,108 @@
+name: Android Build
+
+on:
+  push:
+    branches: [ main ]
+    paths-ignore:
+      - 'release/**'
+      - '**.md'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: android-build
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Kaynak paketini (tools/bootstrap_files.json) ac
+        run: |
+          if [ -f tools/bootstrap_files.json ]; then
+            python3 - <<'PY'
+          import json, os
+          d = json.load(open("tools/bootstrap_files.json", encoding="utf-8"))
+          for p, c in d.items():
+              os.makedirs(os.path.dirname(p) or ".", exist_ok=True)
+              open(p, "w", encoding="utf-8").write(c)
+          print(len(d), "dosya acildi")
+          PY
+            echo "BOOTSTRAPPED=1" >> $GITHUB_ENV
+          fi
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: android-actions/setup-android@v3
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.11.1'
+
+      - name: Release imzasi (varsa GitHub Secrets'tan)
+        env:
+          KS_B64: ${{ secrets.WS_KEYSTORE_BASE64 }}
+        run: |
+          if [ -n "$KS_B64" ]; then
+            echo "$KS_B64" | base64 -d > "$RUNNER_TEMP/release.jks"
+            echo "WS_KEYSTORE_PATH=$RUNNER_TEMP/release.jks" >> $GITHUB_ENV
+            echo "Imza anahtari bulundu."
+          else
+            echo "Imza anahtari yok: release APK imzasiz uretilecek."
+          fi
+
+      - name: Test + Debug APK + Release APK
+        id: build
+        env:
+          WS_KEYSTORE_PASSWORD: ${{ secrets.WS_KEYSTORE_PASSWORD }}
+          WS_KEY_ALIAS: ${{ secrets.WS_KEY_ALIAS }}
+          WS_KEY_PASSWORD: ${{ secrets.WS_KEY_PASSWORD }}
+        run: |
+          set -o pipefail
+          gradle --no-daemon --continue testDebugUnitTest assembleDebug assembleRelease 2>&1 | tee build.log
+
+      - name: Derleme kaydini ci-logs dalina yaz
+        if: always()
+        run: |
+          mkdir -p /tmp/ci && cp build.log /tmp/ci/build.log 2>/dev/null || echo "log yok" > /tmp/ci/build.log
+          grep -E "^e: |error:|FAILED|What went wrong|AAPT|failed" -A3 /tmp/ci/build.log | head -400 > /tmp/ci/errors.txt || true
+          mkdir -p /tmp/ci/tests && cp -r app/build/test-results /tmp/ci/tests/ 2>/dev/null || true
+          echo "${{ job.status }} ${{ github.sha }} $(date -u)" > /tmp/ci/status.txt
+          if [ "${{ steps.build.outcome }}" = "success" ]; then echo "BUILD_OK" >> /tmp/ci/status.txt; else echo "BUILD_FAILED" >> /tmp/ci/status.txt; fi
+          cd /tmp/ci
+          git init -q -b ci-logs
+          git config user.name "ci"; git config user.email "ci@users.noreply.github.com"
+          git add -A && git commit -qm "CI log ${{ github.sha }}"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" ci-logs
+
+      - name: APK'lari release klasorune koy (+ eksikse gradle wrapper)
+        if: steps.build.outcome == 'success'
+        run: |
+          if [ ! -f gradle/wrapper/gradle-wrapper.jar ]; then gradle wrapper --gradle-version 8.11.1; git add -f gradlew gradlew.bat gradle/wrapper; fi
+          if [ "$BOOTSTRAPPED" = "1" ]; then
+            python3 -c "import json,subprocess; d=json.load(open('tools/bootstrap_files.json',encoding='utf-8')); subprocess.run(['git','add','-f']+list(d.keys()),check=True)"
+            git rm -q tools/bootstrap_files.json
+          fi
+          mkdir -p release
+          cp app/build/outputs/apk/debug/app-debug.apk release/WidgetStudio-1.0.0-debug.apk
+          for f in app/build/outputs/apk/release/*.apk; do
+            if [ -f "$f" ]; then cp "$f" "release/WidgetStudio-1.0.0-$(basename "$f" .apk | sed 's/^app-//').apk"; fi
+          done
+          ls -la release
+          git config user.name "ci"; git config user.email "ci@users.noreply.github.com"
+          git add release/*.apk
+          git commit -m "APK: ${{ github.sha }} [skip ci]" || exit 0
+          git push
+
+      - uses: actions/upload-artifact@v4
+        if: steps.build.outcome == 'success'
+        with:
+          name: widget-studio-apk
+          path: release/*.apk
