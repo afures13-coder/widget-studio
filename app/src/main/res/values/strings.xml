@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Widget Studio</string>
+    <string name="widget_loading">Yükleniyor…</string>
+    <string name="reset">Sıfırla</string>
+    <string name="cd_prev">Önceki</string>
+    <string name="cd_play">Oynat/Duraklat</string>
+    <string name="cd_next">Sonraki</string>
+    <string name="cd_minus">Azalt</string>
+    <string name="cd_plus">Artır</string>
+    <string name="wdesc_flip">HTC Sense esintili mekanik flip saat ve hava durumu</string>
+    <string name="wdesc_digital">Dijital, dünya ve ikili saat tasarımları</string>
+    <string name="wdesc_analog">Analog saat kadranları</string>
+    <string name="wdesc_weather">Open-Meteo hava durumu widget\'ları</string>
+    <string name="wdesc_calendar">Takvim, ajanda, tarih ve özel günler</string>
+    <string name="wdesc_system">Pil, depolama, RAM ve ağ durumu</string>
+    <string name="wdesc_music">Çalan müzik bilgisi ve kontrolleri</string>
+    <string name="wdesc_photo">Fotoğraf çerçeveleri ve slayt gösterisi</string>
+    <string name="wdesc_note">Notlar, yapılacaklar ve alışveriş listesi</string>
+    <string name="wdesc_tool">Pomodoro, sayaçlar, kısayollar, döviz, RSS, QR ve sözler</string>
+    <string name="wdesc_studio">Tasarım Stüdyosu\'nda oluşturduğun widget\'lar</string>
+</resources>
