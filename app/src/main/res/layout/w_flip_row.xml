@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/w_root" android:layout_width="match_parent" android:layout_height="match_parent">
+    <ImageView android:id="@+id/w_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:importantForAccessibility="no" />
+    <LinearLayout android:id="@+id/w_content" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="horizontal" android:padding="8dp" android:gravity="center_vertical">
+        <LinearLayout android:id="@+id/flip_pair" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1.3" android:orientation="horizontal">
+        <FrameLayout android:id="@+id/fh_card" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+            <ImageView android:id="@+id/fh_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:importantForAccessibility="no" />
+            <TextClock android:id="@+id/fh_clock" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center"
+                android:fontFamily="sans-serif-condensed" android:textStyle="bold" android:textColor="#FFFFFFFF" android:textSize="60sp"
+                android:includeFontPadding="false" android:singleLine="true" android:format12Hour="hh" android:format24Hour="HH" />
+            <ImageView android:id="@+id/fh_hinge" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:importantForAccessibility="no" />
+        </FrameLayout>
+        <View android:id="@+id/flip_gap" android:layout_width="5dp" android:layout_height="match_parent" />
+        <FrameLayout android:id="@+id/fm_card" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+            <ImageView android:id="@+id/fm_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:importantForAccessibility="no" />
+            <TextClock android:id="@+id/fm_clock" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center"
+                android:fontFamily="sans-serif-condensed" android:textStyle="bold" android:textColor="#FFFFFFFF" android:textSize="60sp"
+                android:includeFontPadding="false" android:singleLine="true" android:format12Hour="hh" android:format24Hour="HH" />
+            <ImageView android:id="@+id/fm_hinge" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:importantForAccessibility="no" />
+        </FrameLayout>
+        </LinearLayout>
+        <ImageView android:id="@+id/fw_icon" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="0.45" android:padding="2dp" android:scaleType="fitCenter" android:importantForAccessibility="no" />
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="0.75" android:orientation="vertical" android:gravity="end">
+            <TextView android:id="@+id/fw_temp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#FFFFFFFF" android:textSize="22sp" android:fontFamily="sans-serif-light" android:singleLine="true" />
+            <TextView android:id="@+id/fw_city" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#FFC9CCD3" android:textSize="11sp" android:singleLine="true" android:ellipsize="end" />
+            <TextClock android:id="@+id/fw_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#FFA0A4AD" android:textSize="11sp" android:singleLine="true" android:format12Hour="EEE d MMM" android:format24Hour="EEE d MMM" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

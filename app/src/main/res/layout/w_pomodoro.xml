@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/w_root" android:layout_width="match_parent" android:layout_height="match_parent">
+    <ImageView android:id="@+id/w_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:importantForAccessibility="no" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center" android:padding="10dp">
+        <TextView android:id="@+id/pm_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#FFA0A4AD" android:textSize="12sp" android:singleLine="true" />
+        <Chronometer android:id="@+id/pm_chrono" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#FFFFFFFF" android:textSize="34sp" android:fontFamily="sans-serif-light" android:singleLine="true" />
+        <TextView android:id="@+id/pm_static" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#FFFFFFFF" android:textSize="34sp" android:fontFamily="sans-serif-light" android:singleLine="true" />
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingTop="4dp">
+            <TextView android:id="@+id/pm_start" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="14dp" android:paddingEnd="14dp" android:paddingTop="5dp" android:paddingBottom="5dp" android:background="@drawable/btn_pill" android:textColor="#FF000000" android:textSize="12sp" android:textStyle="bold" />
+            <View android:layout_width="8dp" android:layout_height="1dp" />
+            <TextView android:id="@+id/pm_reset" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="14dp" android:paddingEnd="14dp" android:paddingTop="5dp" android:paddingBottom="5dp" android:background="@drawable/btn_pill_outline" android:text="@string/reset" android:textColor="#FFFFFFFF" android:textSize="12sp" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>
