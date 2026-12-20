@@ -1,0 +1,422 @@
+{
+ "id": "htc_classics",
+ "name": "HTC Classics",
+ "description": "Amiral gemisi koleksiyon: HTC Sense Flip Clock & Weather'ın modern Android için yeniden yorumu.",
+ "version": 1,
+ "accent": "#4D8DFF",
+ "designs": [
+  {
+   "id": "htc_classic_flip",
+   "name": "HTC Classic Flip",
+   "description": "Klasik antrasit kartlar, menteşeli ayırma çizgisi ve tarih.",
+   "kind": "FLIP",
+   "category": "htc",
+   "layout": "flip_only",
+   "collections": [
+    "featured"
+   ],
+   "sizes": [
+    "4x2",
+    "4x3"
+   ],
+   "style": {
+    "surface": "none",
+    "card": "classic"
+   },
+   "tags": [],
+   "popularity": 95,
+   "isNew": false,
+   "liveNote": "Rakamlar Android TextClock ile her dakika sistem tarafından güncellenir (sürekli arka plan işi yok, pil dostu). Hava durumu seçtiğiniz aralıkla yenilenir. Saat kartlarına dokununca alarmlar açılır."
+  },
+  {
+   "id": "htc_classic_flip_weather",
+   "name": "HTC Classic Flip Weather",
+   "description": "Efsanevi HTC Sense düzeni: saat/dakika kartları, ortada parlak hava ikonu, solda şehir ve tarih, sağda sıcaklık.",
+   "kind": "FLIP",
+   "category": "htc",
+   "layout": "flip_weather",
+   "collections": [
+    "featured"
+   ],
+   "sizes": [
+    "4x2",
+    "4x3"
+   ],
+   "style": {
+    "surface": "none",
+    "card": "classic"
+   },
+   "tags": [],
+   "popularity": 100,
+   "isNew": false,
+   "liveNote": "Rakamlar Android TextClock ile her dakika sistem tarafından güncellenir (sürekli arka plan işi yok, pil dostu). Hava durumu seçtiğiniz aralıkla yenilenir. Saat kartlarına dokununca alarmlar açılır."
+  },
+  {
+   "id": "htc_black_flip",
+   "name": "HTC Black Flip",
+   "description": "Tamamen siyah AMOLED kartlar ve gri kenar ışığı.",
+   "kind": "FLIP",
+   "category": "htc",
+   "layout": "flip_weather",
+   "collections": [
+    "featured"
+   ],
+   "sizes": [
+    "4x2",
+    "4x3"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#000000",
+    "card": "black",
+    "radius": 24
+   },
+   "tags": [],
+   "popularity": 88,
+   "isNew": false,
+   "liveNote": "Rakamlar Android TextClock ile her dakika sistem tarafından güncellenir (sürekli arka plan işi yok, pil dostu). Hava durumu seçtiğiniz aralıkla yenilenir. Saat kartlarına dokununca alarmlar açılır."
+  },
+  {
+   "id": "htc_white_flip",
+   "name": "HTC White Flip",
+   "description": "Beyaz kartlar, koyu rakamlar. Açık duvar kağıtları için.",
+   "kind": "FLIP",
+   "category": "htc",
+   "layout": "flip_weather",
+   "collections": [],
+   "sizes": [
+    "4x2",
+    "4x3"
+   ],
+   "style": {
+    "surface": "none",
+    "card": "white",
+    "text": "#FFFFFF",
+    "text2": "#E6E8EC"
+   },
+   "tags": [],
+   "popularity": 70,
+   "isNew": false,
+   "liveNote": "Rakamlar Android TextClock ile her dakika sistem tarafından güncellenir (sürekli arka plan işi yok, pil dostu). Hava durumu seçtiğiniz aralıkla yenilenir. Saat kartlarına dokununca alarmlar açılır."
+  },
+  {
+   "id": "htc_transparent_flip",
+   "name": "HTC Transparent Flip",
+   "description": "Yarı saydam kartlar; duvar kağıdı arkadan görünür.",
+   "kind": "FLIP",
+   "category": "htc",
+   "layout": "flip_weather",
+   "collections": [
+    "minimal"
+   ],
+   "sizes": [
+    "4x2",
+    "4x3"
+   ],
+   "style": {
+    "surface": "none",
+    "card": "transparent"
+   },
+   "tags": [],
+   "popularity": 74,
+   "isNew": false,
+   "liveNote": "Rakamlar Android TextClock ile her dakika sistem tarafından güncellenir (sürekli arka plan işi yok, pil dostu). Hava durumu seçtiğiniz aralıkla yenilenir. Saat kartlarına dokununca alarmlar açılır."
+  },
+  {
+   "id": "htc_minimal_flip",
+   "name": "HTC Minimal Flip",
+   "description": "Menteşesiz, düz kartlar ve ince ayraç.",
+   "kind": "FLIP",
+   "category": "htc",
+   "layout": "flip_only",
+   "collections": [
+    "minimal"
+   ],
+   "sizes": [
+    "4x2",
+    "4x3"
+   ],
+   "style": {
+    "surface": "none",
+    "card": "minimal"
+   },
+   "tags": [],
+   "popularity": 66,
+   "isNew": false,
+   "liveNote": "Rakamlar Android TextClock ile her dakika sistem tarafından güncellenir (sürekli arka plan işi yok, pil dostu). Hava durumu seçtiğiniz aralıkla yenilenir. Saat kartlarına dokununca alarmlar açılır."
+  },
+  {
+   "id": "htc_3d_flip",
+   "name": "HTC 3D Flip",
+   "description": "Derin gölgeli, yükseltilmiş 3D kartlar ve kabartmalı gövde.",
+   "kind": "FLIP",
+   "category": "htc",
+   "layout": "flip_weather",
+   "collections": [
+    "3d",
+    "featured"
+   ],
+   "sizes": [
+    "4x2",
+    "4x3"
+   ],
+   "style": {
+    "surface": "bevel3d",
+    "bg": "#2A2D33",
+    "bg2": "#0E0F12",
+    "card": "3d",
+    "radius": 26
+   },
+   "tags": [],
+   "popularity": 82,
+   "isNew": true,
+   "liveNote": "Rakamlar Android TextClock ile her dakika sistem tarafından güncellenir (sürekli arka plan işi yok, pil dostu). Hava durumu seçtiğiniz aralıkla yenilenir. Saat kartlarına dokununca alarmlar açılır."
+  },
+  {
+   "id": "htc_retro_flip",
+   "name": "HTC Retro Flip",
+   "description": "70'lerin ahşap tonlu kartları ve krem rakamlar.",
+   "kind": "FLIP",
+   "category": "htc",
+   "layout": "flip_weather",
+   "collections": [
+    "retro"
+   ],
+   "sizes": [
+    "4x2",
+    "4x3"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#2B1D14",
+    "card": "retro",
+    "text": "#FFE0AA",
+    "text2": "#C9A878",
+    "radius": 18
+   },
+   "tags": [],
+   "popularity": 60,
+   "isNew": false,
+   "liveNote": "Rakamlar Android TextClock ile her dakika sistem tarafından güncellenir (sürekli arka plan işi yok, pil dostu). Hava durumu seçtiğiniz aralıkla yenilenir. Saat kartlarına dokununca alarmlar açılır."
+  },
+  {
+   "id": "htc_neon_flip",
+   "name": "HTC Neon Flip",
+   "description": "Neon çerçeveli kartlar ve parlayan rakamlar.",
+   "kind": "FLIP",
+   "category": "htc",
+   "layout": "flip_weather",
+   "collections": [
+    "cyberpunk"
+   ],
+   "sizes": [
+    "4x2",
+    "4x3"
+   ],
+   "style": {
+    "surface": "neon",
+    "bg": "#05050A",
+    "card": "neon",
+    "accent": "#00E5FF",
+    "text": "#E6FBFF"
+   },
+   "tags": [],
+   "popularity": 72,
+   "isNew": true,
+   "liveNote": "Rakamlar Android TextClock ile her dakika sistem tarafından güncellenir (sürekli arka plan işi yok, pil dostu). Hava durumu seçtiğiniz aralıkla yenilenir. Saat kartlarına dokununca alarmlar açılır."
+  },
+  {
+   "id": "htc_premium_weather_clock",
+   "name": "HTC Premium Weather Clock",
+   "description": "Fırçalanmış metal gövde, altın detaylar.",
+   "kind": "FLIP",
+   "category": "htc",
+   "layout": "flip_weather",
+   "collections": [
+    "premium_clock",
+    "featured"
+   ],
+   "sizes": [
+    "4x2",
+    "4x3"
+   ],
+   "style": {
+    "surface": "metal",
+    "bg": "#3A3B40",
+    "bg2": "#18191C",
+    "card": "premium",
+    "accent": "#E2BE6E",
+    "text": "#FFF3DC",
+    "text2": "#CDBF9E",
+    "radius": 22
+   },
+   "tags": [],
+   "popularity": 86,
+   "isNew": false,
+   "liveNote": "Rakamlar Android TextClock ile her dakika sistem tarafından güncellenir (sürekli arka plan işi yok, pil dostu). Hava durumu seçtiğiniz aralıkla yenilenir. Saat kartlarına dokununca alarmlar açılır."
+  },
+  {
+   "id": "htc_large_flip",
+   "name": "HTC Large Flip",
+   "description": "Büyük ekranlar için dev kartlar.",
+   "kind": "FLIP",
+   "category": "htc",
+   "layout": "flip_only",
+   "collections": [],
+   "sizes": [
+    "4x3",
+    "4x4"
+   ],
+   "style": {
+    "surface": "none",
+    "card": "classic"
+   },
+   "tags": [],
+   "popularity": 64,
+   "isNew": false,
+   "liveNote": "Rakamlar Android TextClock ile her dakika sistem tarafından güncellenir (sürekli arka plan işi yok, pil dostu). Hava durumu seçtiğiniz aralıkla yenilenir. Saat kartlarına dokununca alarmlar açılır."
+  },
+  {
+   "id": "htc_compact_flip",
+   "name": "HTC Compact Flip",
+   "description": "Tek sıra: kartlar, hava ikonu ve sıcaklık.",
+   "kind": "FLIP",
+   "category": "htc",
+   "layout": "flip_row",
+   "collections": [],
+   "sizes": [
+    "4x1"
+   ],
+   "style": {
+    "surface": "glass",
+    "card": "classic",
+    "radius": 20
+   },
+   "tags": [],
+   "popularity": 78,
+   "isNew": false,
+   "liveNote": "Rakamlar Android TextClock ile her dakika sistem tarafından güncellenir (sürekli arka plan işi yok, pil dostu). Hava durumu seçtiğiniz aralıkla yenilenir. Saat kartlarına dokununca alarmlar açılır."
+  },
+  {
+   "id": "htc_sense_inspired",
+   "name": "HTC Sense Inspired Edition",
+   "description": "Cam panel üzerinde Sense 3.0 esintili düzen.",
+   "kind": "FLIP",
+   "category": "htc",
+   "layout": "flip_weather",
+   "collections": [
+    "featured"
+   ],
+   "sizes": [
+    "4x2",
+    "4x3"
+   ],
+   "style": {
+    "surface": "glass",
+    "card": "classic",
+    "radius": 28
+   },
+   "tags": [],
+   "popularity": 80,
+   "isNew": false,
+   "liveNote": "Rakamlar Android TextClock ile her dakika sistem tarafından güncellenir (sürekli arka plan işi yok, pil dostu). Hava durumu seçtiğiniz aralıkla yenilenir. Saat kartlarına dokununca alarmlar açılır."
+  },
+  {
+   "id": "htc_midnight",
+   "name": "HTC Midnight Edition",
+   "description": "Gece mavisi kartlar ve degrade panel.",
+   "kind": "FLIP",
+   "category": "htc",
+   "layout": "flip_weather",
+   "collections": [],
+   "sizes": [
+    "4x2",
+    "4x3"
+   ],
+   "style": {
+    "surface": "vgradient",
+    "bg": "#0A1430",
+    "bg2": "#02040C",
+    "card": "midnight",
+    "accent": "#8FB3FF",
+    "text": "#DCE6FF",
+    "radius": 26
+   },
+   "tags": [],
+   "popularity": 68,
+   "isNew": false,
+   "liveNote": "Rakamlar Android TextClock ile her dakika sistem tarafından güncellenir (sürekli arka plan işi yok, pil dostu). Hava durumu seçtiğiniz aralıkla yenilenir. Saat kartlarına dokununca alarmlar açılır."
+  },
+  {
+   "id": "htc_silver",
+   "name": "HTC Silver Edition",
+   "description": "Alüminyum görünümlü gümüş kartlar, koyu rakamlar.",
+   "kind": "FLIP",
+   "category": "htc",
+   "layout": "flip_weather",
+   "collections": [
+    "premium_clock"
+   ],
+   "sizes": [
+    "4x2",
+    "4x3"
+   ],
+   "style": {
+    "surface": "none",
+    "card": "silver"
+   },
+   "tags": [],
+   "popularity": 67,
+   "isNew": false,
+   "liveNote": "Rakamlar Android TextClock ile her dakika sistem tarafından güncellenir (sürekli arka plan işi yok, pil dostu). Hava durumu seçtiğiniz aralıkla yenilenir. Saat kartlarına dokununca alarmlar açılır."
+  },
+  {
+   "id": "htc_weather_card",
+   "name": "HTC Weather",
+   "description": "HTC Sense hava kartı: parlak büyük ikon, şehir ve sıcaklık.",
+   "kind": "WEATHER",
+   "category": "htc",
+   "layout": "w_htc",
+   "collections": [
+    "featured"
+   ],
+   "sizes": [
+    "4x2",
+    "4x1"
+   ],
+   "style": {
+    "surface": "glass",
+    "radius": 26
+   },
+   "tags": [],
+   "popularity": 84,
+   "isNew": false,
+   "liveNote": "Open-Meteo verisi seçtiğiniz aralıkla yenilenir. İnternet yoksa son veri, yaşı belirtilerek gösterilir. Dokununca hava ekranı açılır."
+  },
+  {
+   "id": "htc_sense_analog",
+   "name": "HTC Sense Analog",
+   "description": "Gümüş çerçeveli koyu kadran.",
+   "kind": "ANALOG",
+   "category": "htc",
+   "layout": "analog",
+   "collections": [
+    "premium_clock"
+   ],
+   "sizes": [
+    "2x2",
+    "3x2",
+    "4x4"
+   ],
+   "style": {
+    "surface": "none",
+    "variant": "htc",
+    "accent": "#4D8DFF"
+   },
+   "tags": [],
+   "popularity": 58,
+   "isNew": false,
+   "liveNote": "İbreler Android AnalogClock ile canlı döner. Tasarıma özel ibreler Android 12 ve üzerinde; Android 10–11'de sade standart ibreler kullanılır."
+  }
+ ]
+}

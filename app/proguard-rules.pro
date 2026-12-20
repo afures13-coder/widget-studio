@@ -1,0 +1,3 @@
+-keepattributes *Annotation*, InnerClasses
+-keep,includedescriptorclasses class com.widgetstudio.app.**$$serializer { *; }
+-keepclassmembers class com.widgetstudio.app.** { *** Companion; }

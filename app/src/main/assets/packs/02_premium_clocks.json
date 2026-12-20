@@ -1,0 +1,894 @@
+{
+ "id": "premium_clocks",
+ "name": "Premium Clock Collection",
+ "description": "Dijital, analog, dünya saati, LED, neon, matrix, terminal ve lüks saatler.",
+ "version": 1,
+ "accent": "#FFC24D",
+ "designs": [
+  {
+   "id": "clk_minimal",
+   "name": "Minimal Digital",
+   "description": "Duvar kağıdına karışan ince rakamlar.",
+   "kind": "DIGITAL",
+   "category": "clock",
+   "layout": "digital_center",
+   "collections": [
+    "minimal",
+    "premium_clock"
+   ],
+   "sizes": [
+    "4x2",
+    "4x1",
+    "2x2"
+   ],
+   "style": {
+    "surface": "none",
+    "font": "thin"
+   },
+   "tags": [],
+   "popularity": 80,
+   "isNew": false,
+   "liveNote": "Saat ve tarih sistem tarafından canlı güncellenir. Hava/pil gibi ek bilgiler ~30 dakikada bir tazelenir."
+  },
+  {
+   "id": "clk_amoled",
+   "name": "AMOLED Digital",
+   "description": "Gerçek siyah panel, ince çerçeve.",
+   "kind": "DIGITAL",
+   "category": "clock",
+   "layout": "digital_center",
+   "collections": [
+    "featured"
+   ],
+   "sizes": [
+    "4x2",
+    "4x1",
+    "2x2"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#000000",
+    "font": "light",
+    "border": "#22252B"
+   },
+   "tags": [],
+   "popularity": 79,
+   "isNew": false,
+   "liveNote": "Saat ve tarih sistem tarafından canlı güncellenir. Hava/pil gibi ek bilgiler ~30 dakikada bir tazelenir."
+  },
+  {
+   "id": "clk_glass",
+   "name": "Glass Clock",
+   "description": "Cam panelde saat ve sağda hava durumu.",
+   "kind": "DIGITAL",
+   "category": "clock",
+   "layout": "digital_left",
+   "collections": [
+    "premium_clock"
+   ],
+   "sizes": [
+    "4x2",
+    "4x1",
+    "2x2"
+   ],
+   "style": {
+    "surface": "glass",
+    "font": "light"
+   },
+   "tags": [],
+   "popularity": 78,
+   "isNew": false,
+   "liveNote": "Saat ve tarih sistem tarafından canlı güncellenir. Hava/pil gibi ek bilgiler ~30 dakikada bir tazelenir."
+  },
+  {
+   "id": "clk_gradient",
+   "name": "Gradient Clock",
+   "description": "Mavi-mor degrade.",
+   "kind": "DIGITAL",
+   "category": "clock",
+   "layout": "digital_center",
+   "collections": [
+    "featured",
+    "premium_clock"
+   ],
+   "sizes": [
+    "4x2",
+    "4x1",
+    "2x2"
+   ],
+   "style": {
+    "surface": "gradient",
+    "bg": "#4D8DFF",
+    "bg2": "#8B5CF6",
+    "font": "sans"
+   },
+   "tags": [],
+   "popularity": 77,
+   "isNew": false,
+   "liveNote": "Saat ve tarih sistem tarafından canlı güncellenir. Hava/pil gibi ek bilgiler ~30 dakikada bir tazelenir."
+  },
+  {
+   "id": "clk_led",
+   "name": "LED Clock",
+   "description": "Nokta matris LED paneli, saniyeli.",
+   "kind": "DIGITAL",
+   "category": "clock",
+   "layout": "digital_seconds",
+   "collections": [
+    "retro"
+   ],
+   "sizes": [
+    "4x2",
+    "4x1",
+    "2x2"
+   ],
+   "style": {
+    "surface": "led",
+    "bg": "#0A0303",
+    "accent": "#FF3B30",
+    "text": "#FF5A4E",
+    "text2": "#A33A33",
+    "font": "mono"
+   },
+   "tags": [],
+   "popularity": 76,
+   "isNew": true,
+   "liveNote": "Saat ve tarih sistem tarafından canlı güncellenir. Hava/pil gibi ek bilgiler ~30 dakikada bir tazelenir."
+  },
+  {
+   "id": "clk_neon",
+   "name": "Neon Clock",
+   "description": "Pembe neon ışıma.",
+   "kind": "DIGITAL",
+   "category": "clock",
+   "layout": "digital_glow",
+   "collections": [
+    "cyberpunk"
+   ],
+   "sizes": [
+    "4x2",
+    "4x1",
+    "2x2"
+   ],
+   "style": {
+    "surface": "neon",
+    "bg": "#05040B",
+    "accent": "#FF2E88",
+    "font": "thin"
+   },
+   "tags": [],
+   "popularity": 75,
+   "isNew": false,
+   "liveNote": "Saat ve tarih sistem tarafından canlı güncellenir. Hava/pil gibi ek bilgiler ~30 dakikada bir tazelenir."
+  },
+  {
+   "id": "clk_matrix",
+   "name": "Matrix Clock",
+   "description": "Düşen kod arka planı.",
+   "kind": "DIGITAL",
+   "category": "clock",
+   "layout": "digital_center",
+   "collections": [
+    "cyberpunk",
+    "premium_clock"
+   ],
+   "sizes": [
+    "4x2",
+    "4x1",
+    "2x2"
+   ],
+   "style": {
+    "surface": "matrix",
+    "bg": "#000A02",
+    "accent": "#39FF88",
+    "text": "#7CFFB0",
+    "text2": "#2FAF63",
+    "font": "mono"
+   },
+   "tags": [],
+   "popularity": 74,
+   "isNew": false,
+   "liveNote": "Saat ve tarih sistem tarafından canlı güncellenir. Hava/pil gibi ek bilgiler ~30 dakikada bir tazelenir."
+  },
+  {
+   "id": "clk_cyber",
+   "name": "Cyberpunk Clock",
+   "description": "Pahlı köşeler, sistem çubukları.",
+   "kind": "DIGITAL",
+   "category": "clock",
+   "layout": "digital_info",
+   "collections": [
+    "cyberpunk",
+    "featured"
+   ],
+   "sizes": [
+    "4x2",
+    "4x1",
+    "2x2"
+   ],
+   "style": {
+    "surface": "cyber",
+    "bg": "#0B0A16",
+    "bg2": "#1A0E2E",
+    "accent": "#00E5FF",
+    "border": "#FF2E88",
+    "font": "condensed"
+   },
+   "tags": [],
+   "popularity": 73,
+   "isNew": false,
+   "liveNote": "Saat ve tarih sistem tarafından canlı güncellenir. Hava/pil gibi ek bilgiler ~30 dakikada bir tazelenir."
+  },
+  {
+   "id": "clk_terminal",
+   "name": "Terminal",
+   "description": "Komut satırı görünümü.",
+   "kind": "DIGITAL",
+   "category": "clock",
+   "layout": "digital_terminal",
+   "collections": [
+    "cyberpunk"
+   ],
+   "sizes": [
+    "4x2",
+    "4x3"
+   ],
+   "style": {
+    "surface": "terminal",
+    "bg": "#0C0F0C",
+    "accent": "#39FF88",
+    "text": "#E6FFE9",
+    "text2": "#6E8F73",
+    "font": "mono",
+    "radius": 14
+   },
+   "tags": [],
+   "popularity": 72,
+   "isNew": true,
+   "liveNote": "Saat ve tarih sistem tarafından canlı güncellenir. Hava/pil gibi ek bilgiler ~30 dakikada bir tazelenir."
+  },
+  {
+   "id": "clk_stacked",
+   "name": "Stacked Bold",
+   "description": "Üst üste dev saat ve dakika.",
+   "kind": "DIGITAL",
+   "category": "clock",
+   "layout": "digital_stacked",
+   "collections": [
+    "minimal",
+    "premium_clock"
+   ],
+   "sizes": [
+    "4x2",
+    "4x1",
+    "2x2"
+   ],
+   "style": {
+    "surface": "none",
+    "font": "black",
+    "accent": "#FFC24D"
+   },
+   "tags": [],
+   "popularity": 71,
+   "isNew": false,
+   "liveNote": "Saat ve tarih sistem tarafından canlı güncellenir. Hava/pil gibi ek bilgiler ~30 dakikada bir tazelenir."
+  },
+  {
+   "id": "clk_vertical",
+   "name": "Vertical Clock",
+   "description": "Dikey saat, dar alanlar için.",
+   "kind": "DIGITAL",
+   "category": "clock",
+   "layout": "digital_vertical",
+   "collections": [],
+   "sizes": [
+    "2x2",
+    "2x1"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#101114",
+    "font": "thin",
+    "accent": "#2DE1C2"
+   },
+   "tags": [],
+   "popularity": 70,
+   "isNew": false,
+   "liveNote": "Saat ve tarih sistem tarafından canlı güncellenir. Hava/pil gibi ek bilgiler ~30 dakikada bir tazelenir."
+  },
+  {
+   "id": "clk_pill",
+   "name": "Pill Clock",
+   "description": "Hap şeklinde kompakt saat.",
+   "kind": "DIGITAL",
+   "category": "clock",
+   "layout": "digital_pill",
+   "collections": [
+    "minimal"
+   ],
+   "sizes": [
+    "4x1",
+    "2x1"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#17191E",
+    "radius": 40,
+    "font": "sans"
+   },
+   "tags": [],
+   "popularity": 69,
+   "isNew": false,
+   "liveNote": "Saat ve tarih sistem tarafından canlı güncellenir. Hava/pil gibi ek bilgiler ~30 dakikada bir tazelenir."
+  },
+  {
+   "id": "clk_world",
+   "name": "World Clock",
+   "description": "Birden fazla şehrin saati.",
+   "kind": "DIGITAL",
+   "category": "clock",
+   "layout": "world_clock",
+   "collections": [
+    "premium_clock"
+   ],
+   "sizes": [
+    "4x2",
+    "4x3"
+   ],
+   "style": {
+    "surface": "glass",
+    "font": "light"
+   },
+   "tags": [],
+   "popularity": 68,
+   "isNew": false,
+   "liveNote": "Saat ve tarih sistem tarafından canlı güncellenir. Hava/pil gibi ek bilgiler ~30 dakikada bir tazelenir."
+  },
+  {
+   "id": "clk_dual",
+   "name": "Dual Clock",
+   "description": "Yan yana iki saat dilimi.",
+   "kind": "DIGITAL",
+   "category": "clock",
+   "layout": "digital_dual",
+   "collections": [
+    "premium_clock"
+   ],
+   "sizes": [
+    "4x2",
+    "4x1"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#101114",
+    "font": "light",
+    "accent": "#8B5CF6"
+   },
+   "tags": [],
+   "popularity": 67,
+   "isNew": false,
+   "liveNote": "Saat ve tarih sistem tarafından canlı güncellenir. Hava/pil gibi ek bilgiler ~30 dakikada bir tazelenir."
+  },
+  {
+   "id": "clk_bigdate",
+   "name": "Big Date Clock",
+   "description": "Dev gün numarası ve saat.",
+   "kind": "DIGITAL",
+   "category": "clock",
+   "layout": "digital_bigdate",
+   "collections": [],
+   "sizes": [
+    "4x2",
+    "4x1",
+    "2x2"
+   ],
+   "style": {
+    "surface": "none",
+    "accent": "#FF5C7A"
+   },
+   "tags": [],
+   "popularity": 66,
+   "isNew": false,
+   "liveNote": "Saat ve tarih sistem tarafından canlı güncellenir. Hava/pil gibi ek bilgiler ~30 dakikada bir tazelenir."
+  },
+  {
+   "id": "clk_info",
+   "name": "Info Clock",
+   "description": "Saat + pil + hava + alarm çipleri.",
+   "kind": "DIGITAL",
+   "category": "clock",
+   "layout": "digital_info",
+   "collections": [
+    "featured",
+    "premium_clock"
+   ],
+   "sizes": [
+    "4x2",
+    "4x1",
+    "2x2"
+   ],
+   "style": {
+    "surface": "glass",
+    "font": "light",
+    "accent": "#2DE1C2"
+   },
+   "tags": [],
+   "popularity": 65,
+   "isNew": false,
+   "liveNote": "Saat ve tarih sistem tarafından canlı güncellenir. Hava/pil gibi ek bilgiler ~30 dakikada bir tazelenir."
+  },
+  {
+   "id": "clk_line",
+   "name": "Line Clock",
+   "description": "İnce rakamlar, vurgu çizgisi.",
+   "kind": "DIGITAL",
+   "category": "clock",
+   "layout": "digital_line",
+   "collections": [
+    "minimal"
+   ],
+   "sizes": [
+    "4x2",
+    "4x1",
+    "2x2"
+   ],
+   "style": {
+    "surface": "none",
+    "accent": "#4D8DFF"
+   },
+   "tags": [],
+   "popularity": 64,
+   "isNew": false,
+   "liveNote": "Saat ve tarih sistem tarafından canlı güncellenir. Hava/pil gibi ek bilgiler ~30 dakikada bir tazelenir."
+  },
+  {
+   "id": "clk_luxury",
+   "name": "Luxury Clock",
+   "description": "Serif rakamlar ve altın çerçeve.",
+   "kind": "DIGITAL",
+   "category": "clock",
+   "layout": "digital_luxury",
+   "collections": [
+    "premium_clock"
+   ],
+   "sizes": [
+    "4x2",
+    "4x1",
+    "2x2"
+   ],
+   "style": {
+    "surface": "solid",
+    "bg": "#0D0C0A",
+    "accent": "#E2BE6E",
+    "text": "#FFF6E3",
+    "text2": "#BBAF95",
+    "font": "serif",
+    "radius": 18
+   },
+   "tags": [],
+   "popularity": 63,
+   "isNew": false,
+   "liveNote": "Saat ve tarih sistem tarafından canlı güncellenir. Hava/pil gibi ek bilgiler ~30 dakikada bir tazelenir."
+  },
+  {
+   "id": "clk_futuristic",
+   "name": "Futuristic Clock",
+   "description": "Aurora ışıkları ve dar font.",
+   "kind": "DIGITAL",
+   "category": "clock",
+   "layout": "digital_line",
+   "collections": [
+    "cyberpunk",
+    "premium_clock"
+   ],
+   "sizes": [
+    "4x2",
+    "4x1",
+    "2x2"
+   ],
+   "style": {
+    "surface": "aurora",
+    "bg": "#050510",
+    "bg2": "#8B5CF6",
+    "accent": "#00E5FF",
+    "font": "condensed"
+   },
+   "tags": [],
+   "popularity": 62,
+   "isNew": true,
+   "liveNote": "Saat ve tarih sistem tarafından canlı güncellenir. Hava/pil gibi ek bilgiler ~30 dakikada bir tazelenir."
+  },
+  {
+   "id": "clk_3d",
+   "name": "3D Clock",
+   "description": "Kabartmalı 3D panel.",
+   "kind": "DIGITAL",
+   "category": "clock",
+   "layout": "digital_center",
+   "collections": [
+    "3d"
+   ],
+   "sizes": [
+    "4x2",
+    "4x1",
+    "2x2"
+   ],
+   "style": {
+    "surface": "bevel3d",
+    "bg": "#2B2F3A",
+    "bg2": "#0C0D11",
+    "font": "black"
+   },
+   "tags": [],
+   "popularity": 61,
+   "isNew": false,
+   "liveNote": "Saat ve tarih sistem tarafından canlı güncellenir. Hava/pil gibi ek bilgiler ~30 dakikada bir tazelenir."
+  },
+  {
+   "id": "clk_paper",
+   "name": "Paper Clock",
+   "description": "Kâğıt dokulu sıcak tasarım.",
+   "kind": "DIGITAL",
+   "category": "clock",
+   "layout": "digital_center",
+   "collections": [
+    "retro"
+   ],
+   "sizes": [
+    "4x2",
+    "4x1",
+    "2x2"
+   ],
+   "style": {
+    "surface": "paper",
+    "bg": "#F4EFE4",
+    "text": "#2A2620",
+    "text2": "#7A6F5E",
+    "accent": "#C0392B",
+    "font": "serif",
+    "radius": 16
+   },
+   "tags": [],
+   "popularity": 60,
+   "isNew": false,
+   "liveNote": "Saat ve tarih sistem tarafından canlı güncellenir. Hava/pil gibi ek bilgiler ~30 dakikada bir tazelenir."
+  },
+  {
+   "id": "clk_seconds",
+   "name": "Seconds Glass",
+   "description": "Saniye sayan cam saat.",
+   "kind": "DIGITAL",
+   "category": "clock",
+   "layout": "digital_seconds",
+   "collections": [
+    "premium_clock"
+   ],
+   "sizes": [
+    "4x2",
+    "4x1",
+    "2x2"
+   ],
+   "style": {
+    "surface": "glass",
+    "font": "thin",
+    "accent": "#FFC24D"
+   },
+   "tags": [],
+   "popularity": 59,
+   "isNew": false,
+   "liveNote": "Saat ve tarih sistem tarafından canlı güncellenir. Hava/pil gibi ek bilgiler ~30 dakikada bir tazelenir."
+  },
+  {
+   "id": "an_classic",
+   "name": "Classic Analog",
+   "description": "Özgün analog kadran tasarımı.",
+   "kind": "ANALOG",
+   "category": "clock",
+   "layout": "analog",
+   "collections": [
+    "premium_clock"
+   ],
+   "sizes": [
+    "2x2",
+    "3x2",
+    "4x4"
+   ],
+   "style": {
+    "bg": "#1C1E24",
+    "bg2": "#0B0C0F",
+    "accent": "#4D8DFF",
+    "surface": "none",
+    "variant": "classic"
+   },
+   "tags": [],
+   "popularity": 70,
+   "isNew": false,
+   "liveNote": "İbreler Android AnalogClock ile canlı döner. Tasarıma özel ibreler Android 12 ve üzerinde; Android 10–11'de sade standart ibreler kullanılır."
+  },
+  {
+   "id": "an_minimal",
+   "name": "Minimal Analog",
+   "description": "Özgün analog kadran tasarımı.",
+   "kind": "ANALOG",
+   "category": "clock",
+   "layout": "analog",
+   "collections": [
+    "minimal"
+   ],
+   "sizes": [
+    "2x2",
+    "3x2",
+    "4x4"
+   ],
+   "style": {
+    "bg": "#000000",
+    "accent": "#FFC24D",
+    "surface": "none",
+    "variant": "minimal"
+   },
+   "tags": [],
+   "popularity": 69,
+   "isNew": false,
+   "liveNote": "İbreler Android AnalogClock ile canlı döner. Tasarıma özel ibreler Android 12 ve üzerinde; Android 10–11'de sade standart ibreler kullanılır."
+  },
+  {
+   "id": "an_roman",
+   "name": "Roman Analog",
+   "description": "Özgün analog kadran tasarımı.",
+   "kind": "ANALOG",
+   "category": "clock",
+   "layout": "analog",
+   "collections": [
+    "premium_clock"
+   ],
+   "sizes": [
+    "2x2",
+    "3x2",
+    "4x4"
+   ],
+   "style": {
+    "bg": "#14120F",
+    "accent": "#C9A86A",
+    "text": "#F0E6D2",
+    "surface": "none",
+    "variant": "roman"
+   },
+   "tags": [],
+   "popularity": 68,
+   "isNew": false,
+   "liveNote": "İbreler Android AnalogClock ile canlı döner. Tasarıma özel ibreler Android 12 ve üzerinde; Android 10–11'de sade standart ibreler kullanılır."
+  },
+  {
+   "id": "an_luxury",
+   "name": "Luxury Gold",
+   "description": "Özgün analog kadran tasarımı.",
+   "kind": "ANALOG",
+   "category": "clock",
+   "layout": "analog",
+   "collections": [
+    "premium_clock",
+    "featured"
+   ],
+   "sizes": [
+    "2x2",
+    "3x2",
+    "4x4"
+   ],
+   "style": {
+    "bg": "#1A1A1E",
+    "bg2": "#070708",
+    "accent": "#E2BE6E",
+    "surface": "none",
+    "variant": "luxury"
+   },
+   "tags": [],
+   "popularity": 67,
+   "isNew": false,
+   "liveNote": "İbreler Android AnalogClock ile canlı döner. Tasarıma özel ibreler Android 12 ve üzerinde; Android 10–11'de sade standart ibreler kullanılır."
+  },
+  {
+   "id": "an_railway",
+   "name": "Railway",
+   "description": "Özgün analog kadran tasarımı.",
+   "kind": "ANALOG",
+   "category": "clock",
+   "layout": "analog",
+   "collections": [
+    "premium_clock"
+   ],
+   "sizes": [
+    "2x2",
+    "3x2",
+    "4x4"
+   ],
+   "style": {
+    "accent": "#D21E1E",
+    "surface": "none",
+    "variant": "railway"
+   },
+   "tags": [],
+   "popularity": 66,
+   "isNew": false,
+   "liveNote": "İbreler Android AnalogClock ile canlı döner. Tasarıma özel ibreler Android 12 ve üzerinde; Android 10–11'de sade standart ibreler kullanılır."
+  },
+  {
+   "id": "an_neon",
+   "name": "Neon Analog",
+   "description": "Özgün analog kadran tasarımı.",
+   "kind": "ANALOG",
+   "category": "clock",
+   "layout": "analog",
+   "collections": [
+    "cyberpunk"
+   ],
+   "sizes": [
+    "2x2",
+    "3x2",
+    "4x4"
+   ],
+   "style": {
+    "bg": "#05040B",
+    "accent": "#FF2E88",
+    "surface": "none",
+    "variant": "neon"
+   },
+   "tags": [],
+   "popularity": 65,
+   "isNew": false,
+   "liveNote": "İbreler Android AnalogClock ile canlı döner. Tasarıma özel ibreler Android 12 ve üzerinde; Android 10–11'de sade standart ibreler kullanılır."
+  },
+  {
+   "id": "an_skeleton",
+   "name": "Mechanical Skeleton",
+   "description": "Özgün analog kadran tasarımı.",
+   "kind": "ANALOG",
+   "category": "clock",
+   "layout": "analog",
+   "collections": [
+    "3d",
+    "premium_clock"
+   ],
+   "sizes": [
+    "2x2",
+    "3x2",
+    "4x4"
+   ],
+   "style": {
+    "bg": "#101114",
+    "accent": "#C9CCD3",
+    "surface": "none",
+    "variant": "skeleton"
+   },
+   "tags": [],
+   "popularity": 64,
+   "isNew": false,
+   "liveNote": "İbreler Android AnalogClock ile canlı döner. Tasarıma özel ibreler Android 12 ve üzerinde; Android 10–11'de sade standart ibreler kullanılır."
+  },
+  {
+   "id": "an_dots",
+   "name": "Dots Analog",
+   "description": "Özgün analog kadran tasarımı.",
+   "kind": "ANALOG",
+   "category": "clock",
+   "layout": "analog",
+   "collections": [
+    "premium_clock"
+   ],
+   "sizes": [
+    "2x2",
+    "3x2",
+    "4x4"
+   ],
+   "style": {
+    "bg": "#101114",
+    "bg2": "#000000",
+    "accent": "#2DE1C2",
+    "surface": "none",
+    "variant": "dots"
+   },
+   "tags": [],
+   "popularity": 63,
+   "isNew": false,
+   "liveNote": "İbreler Android AnalogClock ile canlı döner. Tasarıma özel ibreler Android 12 ve üzerinde; Android 10–11'de sade standart ibreler kullanılır."
+  },
+  {
+   "id": "an_bauhaus",
+   "name": "Bauhaus",
+   "description": "Özgün analog kadran tasarımı.",
+   "kind": "ANALOG",
+   "category": "clock",
+   "layout": "analog",
+   "collections": [
+    "premium_clock"
+   ],
+   "sizes": [
+    "2x2",
+    "3x2",
+    "4x4"
+   ],
+   "style": {
+    "accent": "#DE3C28",
+    "surface": "none",
+    "variant": "bauhaus"
+   },
+   "tags": [],
+   "popularity": 62,
+   "isNew": false,
+   "liveNote": "İbreler Android AnalogClock ile canlı döner. Tasarıma özel ibreler Android 12 ve üzerinde; Android 10–11'de sade standart ibreler kullanılır."
+  },
+  {
+   "id": "an_glass",
+   "name": "Glass Analog",
+   "description": "Özgün analog kadran tasarımı.",
+   "kind": "ANALOG",
+   "category": "clock",
+   "layout": "analog",
+   "collections": [
+    "minimal"
+   ],
+   "sizes": [
+    "2x2",
+    "3x2",
+    "4x4"
+   ],
+   "style": {
+    "accent": "#FFFFFF",
+    "surface": "none",
+    "variant": "glass"
+   },
+   "tags": [],
+   "popularity": 61,
+   "isNew": false,
+   "liveNote": "İbreler Android AnalogClock ile canlı döner. Tasarıma özel ibreler Android 12 ve üzerinde; Android 10–11'de sade standart ibreler kullanılır."
+  },
+  {
+   "id": "an_sport",
+   "name": "Sport Chrono",
+   "description": "Özgün analog kadran tasarımı.",
+   "kind": "ANALOG",
+   "category": "clock",
+   "layout": "analog",
+   "collections": [
+    "premium_clock"
+   ],
+   "sizes": [
+    "2x2",
+    "3x2",
+    "4x4"
+   ],
+   "style": {
+    "accent": "#FF8A3D",
+    "surface": "none",
+    "variant": "sport"
+   },
+   "tags": [],
+   "popularity": 60,
+   "isNew": false,
+   "liveNote": "İbreler Android AnalogClock ile canlı döner. Tasarıma özel ibreler Android 12 ve üzerinde; Android 10–11'de sade standart ibreler kullanılır."
+  },
+  {
+   "id": "an_side_classic",
+   "name": "Analog + Tarih",
+   "description": "Solda kadran, sağda gün, tarih ve hava.",
+   "kind": "ANALOG",
+   "category": "clock",
+   "layout": "analog_side",
+   "collections": [
+    "premium_clock"
+   ],
+   "sizes": [
+    "4x2"
+   ],
+   "style": {
+    "surface": "glass",
+    "variant": "classic",
+    "bg": "#1C1E24",
+    "bg2": "#0B0C0F"
+   },
+   "tags": [],
+   "popularity": 62,
+   "isNew": false,
+   "liveNote": "İbreler Android AnalogClock ile canlı döner. Tasarıma özel ibreler Android 12 ve üzerinde; Android 10–11'de sade standart ibreler kullanılır."
+  }
+ ]
+}
