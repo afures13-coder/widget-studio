@@ -10,7 +10,7 @@
                 android:includeFontPadding="false" android:singleLine="true" android:format12Hour="hh" android:format24Hour="HH" />
             <ImageView android:id="@+id/fh_hinge" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:importantForAccessibility="no" />
         </FrameLayout>
-        <View android:id="@+id/flip_gap" android:layout_width="8dp" android:layout_height="match_parent" />
+        <FrameLayout android:id="@+id/flip_gap" android:layout_width="8dp" android:layout_height="match_parent" />
         <FrameLayout android:id="@+id/fm_card" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
             <ImageView android:id="@+id/fm_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:importantForAccessibility="no" />
             <TextClock android:id="@+id/fm_clock" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center"

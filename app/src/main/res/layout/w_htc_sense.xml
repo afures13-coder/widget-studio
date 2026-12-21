@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- HTC Sense Weather Clock: arka plan bitmap + gerçek TextClock rakamları + menteşe/ikon üst katmanı -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/w_root" android:layout_width="match_parent" android:layout_height="match_parent">
+    <ImageView android:id="@+id/w_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:importantForAccessibility="no" />
+    <TextClock android:id="@+id/hs_hour" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center"
+        android:fontFamily="sans-serif-condensed" android:textColor="#FF161616" android:textSize="40sp" android:includeFontPadding="false"
+        android:singleLine="true" android:format12Hour="hh" android:format24Hour="HH" />
+    <TextClock android:id="@+id/hs_min" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center"
+        android:fontFamily="sans-serif-condensed" android:textColor="#FF161616" android:textSize="40sp" android:includeFontPadding="false"
+        android:singleLine="true" android:format12Hour="mm" android:format24Hour="mm" />
+    <TextClock android:id="@+id/hs_date" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="end|top"
+        android:fontFamily="sans-serif-medium" android:textColor="#FFFFFFFF" android:textSize="12sp" android:includeFontPadding="false"
+        android:singleLine="true" android:format12Hour="EEE, d MMM" android:format24Hour="EEE, d MMM" android:shadowColor="#99000000" android:shadowRadius="3" android:shadowDy="1" />
+    <ImageView android:id="@+id/w_overlay" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:importantForAccessibility="no" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+        <FrameLayout android:id="@+id/hs_zone_clock" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:contentDescription="Alarmlar" />
+        <FrameLayout android:id="@+id/hs_zone_weather" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:contentDescription="Hava durumu" />
+    </LinearLayout>
+</FrameLayout>

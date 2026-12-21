@@ -114,10 +114,7 @@ fun OptionsEditor(design: WidgetDesign, options: WidgetOptions, vm: MainViewMode
                 OutlinedTextField(options.qrText, { onChange(options.copy(qrText = it.take(600))) }, label = { Text("Metin, bağlantı veya Wi-Fi bilgisi") }, modifier = Modifier.fillMaxWidth())
                 Text("QR kod cihazda üretilir; içerik hiçbir yere gönderilmez.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
-            l == "t_rss" -> SectionCard("RSS akışı") {
-                OutlinedTextField(options.rssUrl, { onChange(options.copy(rssUrl = it.trim())) }, label = { Text("https:// ile başlayan RSS/Atom adresi") }, singleLine = true, modifier = Modifier.fillMaxWidth())
-                if (options.rssUrl.isNotBlank() && !options.rssUrl.startsWith("https://")) Text("Güvenlik için yalnızca https adresleri desteklenir.", color = MaterialTheme.colorScheme.error)
-            }
+            l == "t_rss" -> RssOptions(options, vm, onChange)
             l == "t_currency" -> SectionCard("Döviz") {
                 ChoiceRow("Baz para birimi", listOf("USD", "EUR", "GBP", "TRY", "CHF", "JPY").map { it to it }, options.currencyBase) { onChange(options.copy(currencyBase = it)) }
                 Text("Gösterilecekler", style = MaterialTheme.typography.labelLarge)
@@ -242,3 +239,26 @@ private fun ShortcutOptions(options: WidgetOptions, onChange: (WidgetOptions) ->
     }
 }
 
+
+@Composable
+private fun RssOptions(options: WidgetOptions, vm: MainViewModel, onChange: (WidgetOptions) -> Unit) {
+    val mine by vm.rssList.collectAsState()
+    var showDir by remember { mutableStateOf(false) }
+    SectionCard("Haber kaynağı") {
+        androidx.compose.material3.FilterChip(options.rssUrl == com.widgetstudio.app.data.FeedRepository.LIST_ALL,
+            { onChange(options.copy(rssUrl = com.widgetstudio.app.data.FeedRepository.LIST_ALL)) }, { Text("Tüm listem (${mine.size} kaynak, karışık)") })
+        mine.forEach { f -> androidx.compose.material3.FilterChip(options.rssUrl == f.url, { onChange(options.copy(rssUrl = f.url)) }, { Text(f.name) }) }
+        OutlinedButton({ showDir = !showDir }) { Text(if (showDir) "Rehberi gizle" else "Rehberden kaynak seç (${vm.rssDirectory.size})") }
+        if (showDir) vm.rssDirectory.groupBy { it.category }.forEach { (cat, list) ->
+            Text(cat, style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
+            list.forEach { f ->
+                ListItem(headlineContent = { Text(f.name) }, supportingContent = { Text(android.net.Uri.parse(f.url).host ?: "") },
+                    modifier = Modifier.fillMaxWidth().clickable { vm.addFeed(f); onChange(options.copy(rssUrl = f.url)); showDir = false })
+            }
+        }
+        OutlinedTextField(if (options.rssUrl.startsWith("https://")) options.rssUrl else "", { onChange(options.copy(rssUrl = it.trim())) },
+            label = { Text("veya https:// akış adresi") }, singleLine = true, modifier = Modifier.fillMaxWidth())
+        Text("Widget'taki başlıklara dokununca haber tarayıcıda açılır. Daha fazla kaynak: Ayarlar › RSS kaynakları.",
+            style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+    }
+}
