@@ -76,23 +76,42 @@ class RenderAllTest {
         val mgr = AppWidgetManager.getInstance(ctx)
         val host = AppWidgetHost(ctx, 4242)
         InstrumentationRegistry.getInstrumentation().runOnMainSync { host.startListening() }
-        val sample = WidgetKind.entries.flatMap { k -> designs.filter { it.kind == k }.take(if (k == WidgetKind.FLIP) 6 else 3) }
+        val sample = WidgetKind.entries.flatMap { k -> designs.filter { it.kind == k }.take(if (k == WidgetKind.FLIP) 8 else 3) }
         for (d in sample) {
             try {
                 val id = host.allocateAppWidgetId()
                 val ok = mgr.bindAppWidgetIdIfAllowed(id, ComponentName(ctx, WidgetUpdater.providerClass(d.kind)))
                 if (!ok) { report.append("SKIP host ${d.id}: bind izni yok\n"); host.deleteAppWidgetId(id); continue }
+                val (w, h) = WidgetSizes.dp(d.defaultSize)
+                // Launcher'ın bildirdiği gerçek boyutu taklit et
+                mgr.updateAppWidgetOptions(id, android.os.Bundle().apply {
+                    putInt(AppWidgetManager.OPTION_APPWIDGET_MIN_WIDTH, w); putInt(AppWidgetManager.OPTION_APPWIDGET_MAX_WIDTH, w)
+                    putInt(AppWidgetManager.OPTION_APPWIDGET_MIN_HEIGHT, h); putInt(AppWidgetManager.OPTION_APPWIDGET_MAX_HEIGHT, h)
+                })
                 WidgetUpdater.saveInstance(ctx, id, d, WidgetOptions())
                 WidgetUpdater.updateNow(ctx, id)
-                val (w, h) = WidgetSizes.dp(d.defaultSize)
                 var bmp: Bitmap? = null
                 var err: Throwable? = null
-                InstrumentationRegistry.getInstrumentation().runOnMainSync {
+                // Gerçek bir pencereye bağla: TextClock/AnalogClock ancak böyle canlı saati gösterir
+                val scenario = androidx.test.core.app.ActivityScenario.launch(MainActivity::class.java)
+                var frame: FrameLayout? = null
+                scenario.onActivity { act ->
                     try {
-                        val hv = host.createView(ctx, id, mgr.getAppWidgetInfo(id))
-                        bmp = drawView(hv, w, h)
+                        val dd = act.resources.displayMetrics.density
+                        val hv = host.createView(act, id, mgr.getAppWidgetInfo(id))
+                        frame = FrameLayout(act).apply { setBackgroundColor(0xFF33405E.toInt()) }
+                        frame!!.addView(hv, FrameLayout.LayoutParams((w * dd).toInt(), (h * dd).toInt()))
+                        act.addContentView(frame, android.view.ViewGroup.LayoutParams((w * dd).toInt(), (h * dd).toInt()))
                     } catch (t: Throwable) { err = t }
                 }
+                Thread.sleep(1500)
+                scenario.onActivity {
+                    try {
+                        val f = frame!!
+                        bmp = Bitmap.createBitmap(f.width.coerceAtLeast(1), f.height.coerceAtLeast(1), Bitmap.Config.ARGB_8888).also { b -> f.draw(Canvas(b)) }
+                    } catch (t: Throwable) { if (err == null) err = t }
+                }
+                scenario.close()
                 err?.let { throw it }
                 save(bmp!!, "host_${d.id}")
                 report.append("OK host ${d.id}\n")
