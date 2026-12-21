@@ -206,6 +206,7 @@ object Gfx {
      * Hava ikonu. style: "htc" (parlak, hacimli, HTC Sense esintili), "flat", "line" (çizgisel), "neon".
      */
     fun weatherIcon(c: Canvas, code: Int, isDay: Boolean, cx: Float, cy: Float, size: Float, style: String = "htc", tint: Int = Color.WHITE) {
+        if (style == "htc") { HtcIcons.draw(c, code, isDay, cx, cy, size * 0.95f); return }
         val icon = WeatherCodes.icon(code)
         val s = size / 100f
         val sunCol = if (style == "line" || style == "neon") tint else Color.rgb(255, 196, 58)
