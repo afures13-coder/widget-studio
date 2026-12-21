@@ -100,6 +100,7 @@ fun AppRoot(vm: MainViewModel, pendingRoute: String?, consumeRoute: () -> Unit) 
             composable("specialdays") { SpecialDaysScreen(vm, back) }
             composable("instances") { InstancesScreen(vm, go, back) }
             composable("privacy") { PrivacyScreen(back) }
+            composable("rss") { com.widgetstudio.app.ui.screens.RssScreen(vm, back) }
         }
     }
 }

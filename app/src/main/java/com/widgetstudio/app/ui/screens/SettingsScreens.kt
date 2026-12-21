@@ -131,6 +131,7 @@ fun SettingsScreen(vm: MainViewModel, go: (String) -> Unit) {
             }
         }
         SectionCard("İçerik") {
+            NavRow("RSS kaynakları", "Hazır rehberden haber kaynağı seç") { go("rss") }
             NavRow("Notlar ve listeler") { go("notes") }
             NavRow("Özel günler", "Doğum günleri, yıldönümleri") { go("specialdays") }
             NavRow("Ana ekrandaki widget'larım") { go("instances") }
@@ -173,6 +174,26 @@ fun WeatherScreen(vm: MainViewModel, back: () -> Unit) {
     Column(Modifier.fillMaxSize()) {
         Bar("Hava durumu", back)
         LazyColumn(contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            w?.let { cur ->
+                item {
+                    com.widgetstudio.app.ui.components.AnimatedWeather(cur.code, cur.isDay, height = 300.dp) {
+                        Column(Modifier.padding(20.dp)) {
+                            Text(cur.city, style = MaterialTheme.typography.headlineMedium, color = androidx.compose.ui.graphics.Color.White, fontWeight = FontWeight.SemiBold)
+                            Text(WeatherCodes.describe(cur.code), color = androidx.compose.ui.graphics.Color.White.copy(alpha = 0.85f))
+                            Text(Units.temp(cur.temp, s.tempUnit), style = MaterialTheme.typography.displayLarge, color = androidx.compose.ui.graphics.Color.White)
+                        }
+                        Row(Modifier.align(Alignment.BottomCenter).fillMaxWidth().padding(12.dp), horizontalArrangement = Arrangement.SpaceEvenly) {
+                            cur.daily.take(5).forEachIndexed { i, d ->
+                                Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                                    Text(if (i == 0) "Bugün" else runCatching { SimpleDateFormat("EEE", Locale("tr")).format(SimpleDateFormat("yyyy-MM-dd", Locale.US).parse(d.date)!!) }.getOrDefault(""),
+                                        color = androidx.compose.ui.graphics.Color.White, fontWeight = FontWeight.SemiBold, style = MaterialTheme.typography.bodySmall)
+                                    Text("${Units.temp(d.max, s.tempUnit)} / ${Units.temp(d.min, s.tempUnit)}", color = androidx.compose.ui.graphics.Color.White, style = MaterialTheme.typography.bodySmall)
+                                }
+                            }
+                        }
+                    }
+                }
+            }
             item {
                 SectionCard {
                     val cur = w

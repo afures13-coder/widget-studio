@@ -53,6 +53,14 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
 
     val remoteConfigured get() = wsa.catalog.remoteConfigured
 
+    // RSS
+    val rssDirectory get() = wsa.feeds.directory
+    val rssList: StateFlow<List<com.widgetstudio.app.data.FeedSource>> = wsa.feeds.myList.stateIn(viewModelScope, SharingStarted.Eagerly, emptyList())
+    fun addFeed(s: com.widgetstudio.app.data.FeedSource) = viewModelScope.launch { wsa.feeds.add(s); WidgetUpdater.updateKind(getApplication(), com.widgetstudio.app.catalog.WidgetKind.TOOL) }
+    fun removeFeed(url: String) = viewModelScope.launch { wsa.feeds.remove(url); WidgetUpdater.updateKind(getApplication(), com.widgetstudio.app.catalog.WidgetKind.TOOL) }
+    suspend fun discoverFeeds(site: String) = runCatching { wsa.feeds.discover(site) }
+    suspend fun loadFeed(url: String, force: Boolean = false) = runCatching { wsa.feeds.rss(url, if (force) 0 else 30) }
+
     fun sections(all: List<WidgetDesign>, favs: Set<String>): List<Section> {
         fun col(c: String) = all.filter { c in it.collections }
         return listOf(
