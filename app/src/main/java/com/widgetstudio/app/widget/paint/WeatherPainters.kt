@@ -23,7 +23,7 @@ object WeatherPainters {
     val layouts = setOf(
         "w_htc", "w_large", "w_minimal", "w_glass", "w_hourly", "w_daily_list", "w_5day", "w_7day", "w_dashboard",
         "w_sun", "w_uv", "w_humidity", "w_wind", "w_rain", "w_aqi", "w_feels", "w_graph", "w_pill", "w_icon", "w_poster",
-        "w_split", "w_ticker",
+        "w_split", "w_ticker", "w_htc_strip",
     )
 
     private val tr = Locale("tr")
@@ -292,6 +292,23 @@ object WeatherPainters {
                     Gfx.weatherIcon(c, if (i == 0) wx.code else d.code, if (i == 0) wx.isDay else true, x0 + half / 2, h * 0.45f, min(half * 0.55f, h * 0.38f), iconStyle, fg)
                     Gfx.drawCentered(c, if (i == 0) Units.temp(wx.temp, unit) else Units.temp(d.max, unit), x0 + half / 2, h * 0.74f, Gfx.text(min(22 * u, h * 0.16f), fg, "light"))
                     Gfx.drawCentered(c, "${Units.temp(d.max, unit)} / ${Units.temp(d.min, unit)}", x0 + half / 2, h - pad * 0.7f, Gfx.text(10 * u, fg2, font))
+                }
+            }
+            "w_htc_strip" -> {
+                // HTC Sense 5 günlük tahmin şeridi
+                val glass = android.graphics.RectF(0f, 0f, w, h * 0.42f)
+                c.drawRoundRect(glass, 12 * u, 12 * u, Paint(Paint.ANTI_ALIAS_FLAG).apply {
+                    shader = LinearGradient(0f, 0f, 0f, glass.bottom, Color.argb(90, 255, 255, 255), Color.argb(20, 255, 255, 255), Shader.TileMode.CLAMP)
+                })
+                val n = 5
+                val cw = w / n
+                wx.daily.take(n).forEachIndexed { i, d ->
+                    val cx = cw * (i + 0.5f)
+                    HtcIcons.draw(c, d.code, if (i == 0) wx.isDay else true, cx, h * 0.3f, min(cw * 0.85f, h * 0.55f))
+                    val tp = Gfx.text(min(10.5f * u, h * 0.13f), Color.WHITE, font, Paint.Align.CENTER).apply { setShadowLayer(2 * u, 0f, u, Color.argb(160, 0, 0, 0)) }
+                    c.drawText("${Units.temp(d.max, unit)} / ${Units.temp(d.min, unit)}", cx, h * 0.73f, tp)
+                    val name = if (i == 0) (if (wx.isDay) "Bugün" else "Bu gece") else dayName(d.date)
+                    c.drawText(name, cx, h * 0.9f, Gfx.text(min(11 * u, h * 0.14f), Color.WHITE, "bold", Paint.Align.CENTER).apply { setShadowLayer(2 * u, 0f, u, Color.argb(160, 0, 0, 0)) })
                 }
             }
             "w_ticker" -> {

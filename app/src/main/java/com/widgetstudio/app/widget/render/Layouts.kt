@@ -16,7 +16,7 @@ import com.widgetstudio.app.widget.paint.WeatherPainters
  */
 object Layouts {
     val byKind: Map<WidgetKind, Set<String>> = mapOf(
-        WidgetKind.FLIP to setOf("flip_weather", "flip_only", "flip_row"),
+        WidgetKind.FLIP to setOf("flip_weather", "flip_only", "flip_row", "htc_sense", "htc_sense_compact"),
         WidgetKind.DIGITAL to setOf("digital_center", "digital_left", "digital_stacked", "digital_terminal", "digital_seconds", "digital_pill",
             "digital_dual", "world_clock", "digital_bigdate", "digital_info", "digital_line", "digital_luxury", "digital_vertical", "digital_glow"),
         WidgetKind.ANALOG to setOf("analog", "analog_side"),

@@ -21,6 +21,7 @@ object ClockRenderers {
 
     // ---------------------------------------------------------------- HTC FLIP
     fun flip(ctx: RenderCtx): RemoteViews {
+        if (ctx.design.layout.startsWith("htc_sense")) return HtcSense.render(ctx)
         val p = Parts(ctx)
         // Duyarlı (responsive) seçim: alan küçüldükçe daha kompakt şablona geç.
         val requested = ctx.design.layout
