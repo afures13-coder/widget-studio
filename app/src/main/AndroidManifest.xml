@@ -100,6 +100,10 @@
             <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_info_studio" />
         </receiver>
 
+        <service android:name=".widget.RssWidgetService" android:exported="false" android:permission="android.permission.BIND_REMOTEVIEWS" />
+        <activity android:name=".widget.OpenLinkActivity" android:exported="false" android:excludeFromRecents="true" android:noHistory="true"
+            android:taskAffinity="" android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+
         <receiver android:name=".widget.PinResultReceiver" android:exported="false" />
         <receiver android:name=".widget.WidgetActionReceiver" android:exported="false" />
         <receiver android:name=".widget.SystemEventReceiver" android:exported="true">

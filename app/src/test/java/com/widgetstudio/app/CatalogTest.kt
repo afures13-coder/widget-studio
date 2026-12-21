@@ -56,7 +56,7 @@ class CatalogTest {
 
     @Test fun collectionTargetsAreMet() {
         val count = designs.groupingBy { it.kind }.eachCount()
-        assertEquals(15, designs.count { it.categoryEnum == Category.HTC && it.kind == WidgetKind.FLIP })
+        assertTrue(designs.count { it.categoryEnum == Category.HTC && it.kind == WidgetKind.FLIP } >= 15)
         assertTrue("saat >= 40", (count[WidgetKind.FLIP] ?: 0) + (count[WidgetKind.DIGITAL] ?: 0) + (count[WidgetKind.ANALOG] ?: 0) >= 40)
         assertTrue("hava >= 20", (count[WidgetKind.WEATHER] ?: 0) >= 20)
     }
@@ -117,5 +117,24 @@ class CatalogTest {
         val a = WidgetOptions(use24h = true, accent = "#FF0000", counter = 3)
         val enc = Json.encodeToString(WidgetOptions.serializer(), a)
         assertEquals(a, Json.decodeFromString(WidgetOptions.serializer(), enc))
+    }
+
+    /** Ana ekran widget'ları yalnızca RemoteViews'in izin verdiği görünümleri kullanabilir (ör. düz View yasak). */
+    @Test fun remoteViewsLayoutsUseOnlyAllowedViews() {
+        val allowed = setOf("FrameLayout", "LinearLayout", "RelativeLayout", "GridLayout", "AnalogClock", "Button", "Chronometer", "ImageButton",
+            "ImageView", "ProgressBar", "TextView", "ViewFlipper", "ListView", "GridView", "StackView", "AdapterViewFlipper", "TextClock")
+        val dir = listOf(File("src/main/res/layout"), File("app/src/main/res/layout")).first { it.exists() }
+        val bad = dir.listFiles { f -> f.name.startsWith("w_") || f.name.startsWith("part_") }!!.flatMap { f ->
+            Regex("<([A-Za-z.]+)[\\s>/]").findAll(f.readText()).map { it.groupValues[1] }.filter { it != "xml" && it !in allowed }.map { "${f.name}: $it" }.toList()
+        }
+        assertTrue("RemoteViews'te izin verilmeyen görünümler: $bad", bad.isEmpty())
+    }
+
+    @Test fun rssDirectoryIsValid() {
+        val f = listOf(File("src/main/assets/rss_feeds.json"), File("app/src/main/assets/rss_feeds.json")).first { it.exists() }
+        val d = json.decodeFromString(com.widgetstudio.app.data.FeedDirectory.serializer(), f.readText())
+        assertTrue(d.feeds.size >= 30)
+        assertTrue(d.feeds.all { it.url.startsWith("https://") })
+        assertEquals(d.feeds.size, d.feeds.map { it.id }.toSet().size)
     }
 }

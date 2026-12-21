@@ -86,13 +86,6 @@
    "lang": "tr"
   },
   {
-   "id": "t24",
-   "name": "T24",
-   "category": "Gündem",
-   "url": "https://t24.com.tr/rss",
-   "lang": "tr"
-  },
-  {
    "id": "bianet",
    "name": "Bianet",
    "category": "Gündem",
@@ -163,31 +156,10 @@
    "lang": "tr"
   },
   {
-   "id": "technopat",
-   "name": "Technopat",
-   "category": "Teknoloji",
-   "url": "https://www.technopat.net/feed/",
-   "lang": "tr"
-  },
-  {
-   "id": "ntv_spor",
-   "name": "NTV Spor",
-   "category": "Spor",
-   "url": "https://www.ntvspor.net/rss",
-   "lang": "tr"
-  },
-  {
    "id": "aa_spor",
    "name": "AA Spor",
    "category": "Spor",
    "url": "https://www.aa.com.tr/tr/rss/default?cat=spor",
-   "lang": "tr"
-  },
-  {
-   "id": "fanatik",
-   "name": "Fanatik",
-   "category": "Spor",
-   "url": "https://www.fanatik.com.tr/rss/anasayfa",
    "lang": "tr"
   },
   {
@@ -335,13 +307,6 @@
    "name": "BBC Sport",
    "category": "Spor (İngilizce)",
    "url": "https://feeds.bbci.co.uk/sport/rss.xml",
-   "lang": "en"
-  },
-  {
-   "id": "espn",
-   "name": "ESPN",
-   "category": "Spor (İngilizce)",
-   "url": "https://www.espn.com/espn/rss/news",
    "lang": "en"
   }
  ]

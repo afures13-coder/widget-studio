@@ -1,5 +1,16 @@
 # Sürüm notları
 
+## 1.1.0
+- **Düzeltme:** HTC Flip saatler ve Pomodoro ana ekranda yüklenmiyordu (“Widget eklenemedi” / boş kutu). Neden: düzenlerde RemoteViews'in izin vermediği düz `View` kullanılmıştı. Artık birim testi bunu engelliyor.
+- **Düzeltme:** Döviz ve RSS widget'ları veriyi hiç yüklemiyordu (şablon adı hatası).
+- **Düzeltme:** İlk eklemede hava durumu hemen indiriliyor; yapışkan not varsayılan sarı.
+- **Yeni:** HTC Sense Weather Clock ailesi (beyaz/koyu/gümüş kartlar, büyük fotogerçekçi ikon, bilgi paneli, 5 günlük şerit) + ayrı 5 günlük tahmin widget'ı.
+- **Yeni:** Fotogerçekçi HTC tarzı hava ikonları (güneş, kraterli ay, hacimli bulut, kar tanesi, yağmur, şimşek).
+- **Yeni:** RSS rehberi (44 doğrulanmış Türkçe/yabancı kaynak), listem, okuyucu, siteden otomatik akış bulma; kaydırılabilir ve başlıkları tıklanabilir RSS widget'ı.
+- **Yeni:** Animasyonlu hava ekranı (yağmur, kar, bulut, ışıma, yıldızlar, şimşek).
+- **Yeni:** Ayarlar › Tanılama (çökme ve widget hata kaydı, kopyala).
+- CI: emülatörde her tasarımı gerçek widget host üzerinden çizen test; her başarılı derlemede GitHub Release.
+
 ## 1.0.0 — İlk sürüm
 
 **Faz 1 – Temel**

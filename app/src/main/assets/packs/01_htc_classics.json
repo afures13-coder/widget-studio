@@ -6,6 +6,120 @@
  "accent": "#4D8DFF",
  "designs": [
   {
+   "id": "htc_sense_weather_clock",
+   "name": "HTC Sense Weather Clock",
+   "description": "Orijinal HTC Sense görünümü: beyaz parlak flip kartlar, kartların üzerine taşan fotogerçekçi hava ikonu, şehir/durum/tarih/sıcaklık paneli ve 5 günlük tahmin şeridi.",
+   "kind": "FLIP",
+   "category": "htc",
+   "layout": "htc_sense",
+   "collections": [
+    "featured"
+   ],
+   "sizes": [
+    "4x3",
+    "4x4"
+   ],
+   "style": {
+    "surface": "none",
+    "card": "white",
+    "opacity": 1.0
+   },
+   "tags": [],
+   "popularity": 120,
+   "isNew": true,
+   "liveNote": "Rakamlar Android TextClock ile her dakika sistem tarafından güncellenir (sürekli arka plan işi yok, pil dostu). Hava durumu seçtiğiniz aralıkla yenilenir. Saat kartlarına dokununca alarmlar açılır."
+  },
+  {
+   "id": "htc_sense_clock",
+   "name": "HTC Sense Clock",
+   "description": "Tahmin şeridi olmadan: beyaz flip kartlar, büyük hava ikonu ve bilgi paneli.",
+   "kind": "FLIP",
+   "category": "htc",
+   "layout": "htc_sense_compact",
+   "collections": [
+    "featured"
+   ],
+   "sizes": [
+    "4x2"
+   ],
+   "style": {
+    "surface": "none",
+    "card": "white"
+   },
+   "tags": [],
+   "popularity": 118,
+   "isNew": true,
+   "liveNote": "Rakamlar Android TextClock ile her dakika sistem tarafından güncellenir (sürekli arka plan işi yok, pil dostu). Hava durumu seçtiğiniz aralıkla yenilenir. Saat kartlarına dokununca alarmlar açılır."
+  },
+  {
+   "id": "htc_sense_dark",
+   "name": "HTC Sense Dark",
+   "description": "Aynı Sense düzeni, koyu kartlar ve beyaz rakamlar.",
+   "kind": "FLIP",
+   "category": "htc",
+   "layout": "htc_sense",
+   "collections": [
+    "featured"
+   ],
+   "sizes": [
+    "4x3",
+    "4x4"
+   ],
+   "style": {
+    "surface": "none",
+    "card": "black"
+   },
+   "tags": [],
+   "popularity": 110,
+   "isNew": true,
+   "liveNote": "Rakamlar Android TextClock ile her dakika sistem tarafından güncellenir (sürekli arka plan işi yok, pil dostu). Hava durumu seçtiğiniz aralıkla yenilenir. Saat kartlarına dokununca alarmlar açılır."
+  },
+  {
+   "id": "htc_sense_silver",
+   "name": "HTC Sense Silver",
+   "description": "Gümüş alüminyum kartlarla Sense düzeni.",
+   "kind": "FLIP",
+   "category": "htc",
+   "layout": "htc_sense",
+   "collections": [
+    "premium_clock"
+   ],
+   "sizes": [
+    "4x3",
+    "4x4"
+   ],
+   "style": {
+    "surface": "none",
+    "card": "silver"
+   },
+   "tags": [],
+   "popularity": 100,
+   "isNew": true,
+   "liveNote": "Rakamlar Android TextClock ile her dakika sistem tarafından güncellenir (sürekli arka plan işi yok, pil dostu). Hava durumu seçtiğiniz aralıkla yenilenir. Saat kartlarına dokununca alarmlar açılır."
+  },
+  {
+   "id": "htc_sense_forecast",
+   "name": "HTC Sense 5 Günlük Tahmin",
+   "description": "Sense kilit ekranındaki cam şerit üzerinde 5 günlük tahmin.",
+   "kind": "WEATHER",
+   "category": "htc",
+   "layout": "w_htc_strip",
+   "collections": [
+    "featured"
+   ],
+   "sizes": [
+    "4x1",
+    "4x2"
+   ],
+   "style": {
+    "surface": "none"
+   },
+   "tags": [],
+   "popularity": 105,
+   "isNew": true,
+   "liveNote": "Open-Meteo verisi seçtiğiniz aralıkla yenilenir. İnternet yoksa son veri, yaşı belirtilerek gösterilir. Dokununca hava ekranı açılır."
+  },
+  {
    "id": "htc_classic_flip",
    "name": "HTC Classic Flip",
    "description": "Klasik antrasit kartlar, menteşeli ayırma çizgisi ve tarih.",
