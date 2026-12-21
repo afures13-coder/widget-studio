@@ -113,18 +113,20 @@ object HtcSense {
         val d = ctx.context.resources.displayMetrics.density
         fun px(dp: Float) = (dp * d).toInt()
         val digit = ctx.options.textColor?.let { Gfx.color(it) } ?: col.digit
-        val digitDp = 34f * g.unit
+        val digitDp = 31f * g.unit
         val hf = if (ctx.use24) "HH" else "hh"
-        listOf(R.id.hs_hour to (9f to 46f), R.id.hs_min to (54f to 91f)).forEachIndexed { i, (id, xs) ->
+        // Kart alanı: kapsayıcının dolgusu kartların dış sınırını, ara boşluğun dolgusu iki kart arasını belirler.
+        rv.setViewPadding(R.id.hs_cards, px(g.x(9f)), px(g.y(1f)), px(g.wDp - g.x(91f)), px(g.hDp - g.y(41f)))
+        rv.setViewPadding(R.id.hs_gap, px(8f * g.unit), 0, 0, 0)
+        listOf(R.id.hs_hour, R.id.hs_min).forEachIndexed { i, id ->
             rv.setTextColor(id, digit)
             rv.setTextViewTextSize(id, TypedValue.COMPLEX_UNIT_DIP, digitDp)
-            rv.setViewPadding(id, px(g.x(xs.first)), px(g.y(1f)), px(g.wDp - g.x(xs.second)), px(g.hDp - g.y(41f)))
             val f = if (i == 0) hf else "mm"
             rv.setCharSequence(id, "setFormat12Hour", f); rv.setCharSequence(id, "setFormat24Hour", f)
             ctx.options.timeZone?.let { rv.setString(id, "setTimeZone", it) }
         }
-        rv.setTextViewTextSize(R.id.hs_date, TypedValue.COMPLEX_UNIT_DIP, 4.4f * g.unit)
-        rv.setViewPadding(R.id.hs_date, 0, px(g.y(38.2f)), px(g.wDp - g.x(94f)), 0)
+        rv.setTextViewTextSize(R.id.hs_date, TypedValue.COMPLEX_UNIT_DIP, 4.2f * g.unit)
+        rv.setViewPadding(R.id.hs_date, 0, px(g.y(34.6f)), px(g.wDp - g.x(94f)), 0)
         ctx.options.timeZone?.let { rv.setString(R.id.hs_date, "setTimeZone", it) }
         rv.setOnClickPendingIntent(R.id.hs_zone_clock, Intents.alarms(ctx.context, ctx.appWidgetId))
         rv.setOnClickPendingIntent(R.id.hs_zone_weather, Intents.openWeather(ctx.context, ctx.appWidgetId))
