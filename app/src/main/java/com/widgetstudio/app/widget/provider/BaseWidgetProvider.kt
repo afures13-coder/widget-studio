@@ -15,12 +15,19 @@ import kotlinx.coroutines.launch
  */
 abstract class BaseWidgetProvider(val kind: WidgetKind) : AppWidgetProvider() {
     override fun onUpdate(context: Context, appWidgetManager: AppWidgetManager, appWidgetIds: IntArray) {
-        WidgetUpdater.update(context, appWidgetIds)
+        // goAsync: çizim bitene kadar süreç canlı tutulur (aksi halde widget boş kalabilir).
+        val app = context.applicationContext
+        val pending = goAsync()
+        WidgetUpdater.scope.launch {
+            try { appWidgetIds.forEach { WidgetUpdater.updateNow(app, it) } } finally { pending.finish() }
+        }
     }
 
     override fun onAppWidgetOptionsChanged(context: Context, appWidgetManager: AppWidgetManager, appWidgetId: Int, newOptions: Bundle) {
         // Yeniden boyutlandırma: içerik yeni boyuta göre yeniden çizilir.
-        WidgetUpdater.update(context, intArrayOf(appWidgetId))
+        val app = context.applicationContext
+        val pending = goAsync()
+        WidgetUpdater.scope.launch { try { WidgetUpdater.updateNow(app, appWidgetId) } finally { pending.finish() } }
     }
 
     override fun onEnabled(context: Context) {

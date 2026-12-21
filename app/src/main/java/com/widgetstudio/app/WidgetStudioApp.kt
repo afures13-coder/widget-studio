@@ -24,6 +24,7 @@ class WidgetStudioApp : Application() {
 
     override fun onCreate() {
         super.onCreate()
+        com.widgetstudio.app.widget.Diagnostics.installCrashHandler(this)
         appScope.launch {
             catalog.ensureDefaults()
             if (WidgetUpdater.allIds(this@WidgetStudioApp).isNotEmpty()) WidgetUpdater.schedulePeriodic(this@WidgetStudioApp)

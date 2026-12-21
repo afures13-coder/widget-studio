@@ -120,9 +120,14 @@ object WidgetUpdater {
             }
         }.getOrElse { e ->
             Log.w(TAG, "Widget $id çizilemedi: ${e.javaClass.simpleName}")
-            placeholder(context, id, "Widget çizilemedi · dokun")
+            Diagnostics.record(context, "widget $id", e)
+            placeholder(context, id, "Widget çizilemedi (${e.javaClass.simpleName}) · dokun")
         }
-        runCatching { mgr.updateAppWidget(id, rv) }.onFailure { Log.w(TAG, "updateAppWidget başarısız: ${it.javaClass.simpleName}") }
+        runCatching { mgr.updateAppWidget(id, rv) }.onFailure {
+            Log.w(TAG, "updateAppWidget başarısız: ${it.javaClass.simpleName}")
+            Diagnostics.record(context, "updateAppWidget $id", it)
+            runCatching { mgr.updateAppWidget(id, placeholder(context, id, "Widget çok büyük/geçersiz · dokun")) }
+        }
     }
 
     private fun placeholder(context: Context, id: Int, text: String) = RemoteViews(context.packageName, R.layout.w_root).apply {

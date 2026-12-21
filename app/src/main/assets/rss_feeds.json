@@ -1,0 +1,348 @@
+{
+ "version": 1,
+ "feeds": [
+  {
+   "id": "bbc_turkce",
+   "name": "BBC Türkçe",
+   "category": "Gündem",
+   "url": "https://feeds.bbci.co.uk/turkce/rss.xml",
+   "lang": "tr"
+  },
+  {
+   "id": "dw_turkce",
+   "name": "DW Türkçe",
+   "category": "Gündem",
+   "url": "https://rss.dw.com/rdf/rss-tur-all",
+   "lang": "tr"
+  },
+  {
+   "id": "euronews_tr",
+   "name": "Euronews Türkçe",
+   "category": "Gündem",
+   "url": "https://tr.euronews.com/rss",
+   "lang": "tr"
+  },
+  {
+   "id": "ntv_gundem",
+   "name": "NTV Gündem",
+   "category": "Gündem",
+   "url": "https://www.ntv.com.tr/gundem.rss",
+   "lang": "tr"
+  },
+  {
+   "id": "ntv_sondakika",
+   "name": "NTV Son Dakika",
+   "category": "Gündem",
+   "url": "https://www.ntv.com.tr/son-dakika.rss",
+   "lang": "tr"
+  },
+  {
+   "id": "cnnturk",
+   "name": "CNN Türk",
+   "category": "Gündem",
+   "url": "https://www.cnnturk.com/feed/rss/all/news",
+   "lang": "tr"
+  },
+  {
+   "id": "hurriyet",
+   "name": "Hürriyet Anasayfa",
+   "category": "Gündem",
+   "url": "https://www.hurriyet.com.tr/rss/anasayfa",
+   "lang": "tr"
+  },
+  {
+   "id": "haberturk",
+   "name": "Habertürk",
+   "category": "Gündem",
+   "url": "https://www.haberturk.com/rss",
+   "lang": "tr"
+  },
+  {
+   "id": "trthaber",
+   "name": "TRT Haber Manşet",
+   "category": "Gündem",
+   "url": "https://www.trthaber.com/manset_articles.rss",
+   "lang": "tr"
+  },
+  {
+   "id": "aa_guncel",
+   "name": "Anadolu Ajansı Güncel",
+   "category": "Gündem",
+   "url": "https://www.aa.com.tr/tr/rss/default?cat=guncel",
+   "lang": "tr"
+  },
+  {
+   "id": "milliyet",
+   "name": "Milliyet",
+   "category": "Gündem",
+   "url": "https://www.milliyet.com.tr/rss/rssnew/gundemrss.xml",
+   "lang": "tr"
+  },
+  {
+   "id": "sozcu",
+   "name": "Sözcü",
+   "category": "Gündem",
+   "url": "https://www.sozcu.com.tr/feeds-rss-category-sozcu",
+   "lang": "tr"
+  },
+  {
+   "id": "t24",
+   "name": "T24",
+   "category": "Gündem",
+   "url": "https://t24.com.tr/rss",
+   "lang": "tr"
+  },
+  {
+   "id": "bianet",
+   "name": "Bianet",
+   "category": "Gündem",
+   "url": "https://bianet.org/biamag.rss",
+   "lang": "tr"
+  },
+  {
+   "id": "ntv_ekonomi",
+   "name": "NTV Ekonomi",
+   "category": "Ekonomi",
+   "url": "https://www.ntv.com.tr/ekonomi.rss",
+   "lang": "tr"
+  },
+  {
+   "id": "bloomberght",
+   "name": "Bloomberg HT",
+   "category": "Ekonomi",
+   "url": "https://www.bloomberght.com/rss",
+   "lang": "tr"
+  },
+  {
+   "id": "dunya",
+   "name": "Dünya Gazetesi",
+   "category": "Ekonomi",
+   "url": "https://www.dunya.com/rss",
+   "lang": "tr"
+  },
+  {
+   "id": "aa_ekonomi",
+   "name": "AA Ekonomi",
+   "category": "Ekonomi",
+   "url": "https://www.aa.com.tr/tr/rss/default?cat=ekonomi",
+   "lang": "tr"
+  },
+  {
+   "id": "webtekno",
+   "name": "Webtekno",
+   "category": "Teknoloji",
+   "url": "https://www.webtekno.com/rss.xml",
+   "lang": "tr"
+  },
+  {
+   "id": "shiftdelete",
+   "name": "ShiftDelete.Net",
+   "category": "Teknoloji",
+   "url": "https://shiftdelete.net/feed",
+   "lang": "tr"
+  },
+  {
+   "id": "donanimhaber",
+   "name": "DonanımHaber",
+   "category": "Teknoloji",
+   "url": "https://www.donanimhaber.com/rss/tum/",
+   "lang": "tr"
+  },
+  {
+   "id": "log",
+   "name": "LOG",
+   "category": "Teknoloji",
+   "url": "https://www.log.com.tr/feed/",
+   "lang": "tr"
+  },
+  {
+   "id": "ntv_teknoloji",
+   "name": "NTV Teknoloji",
+   "category": "Teknoloji",
+   "url": "https://www.ntv.com.tr/teknoloji.rss",
+   "lang": "tr"
+  },
+  {
+   "id": "technopat",
+   "name": "Technopat",
+   "category": "Teknoloji",
+   "url": "https://www.technopat.net/feed/",
+   "lang": "tr"
+  },
+  {
+   "id": "ntv_spor",
+   "name": "NTV Spor",
+   "category": "Spor",
+   "url": "https://www.ntvspor.net/rss",
+   "lang": "tr"
+  },
+  {
+   "id": "aa_spor",
+   "name": "AA Spor",
+   "category": "Spor",
+   "url": "https://www.aa.com.tr/tr/rss/default?cat=spor",
+   "lang": "tr"
+  },
+  {
+   "id": "fanatik",
+   "name": "Fanatik",
+   "category": "Spor",
+   "url": "https://www.fanatik.com.tr/rss/anasayfa",
+   "lang": "tr"
+  },
+  {
+   "id": "evrimagaci",
+   "name": "Evrim Ağacı",
+   "category": "Bilim ve Sağlık",
+   "url": "https://evrimagaci.org/rss.xml",
+   "lang": "tr"
+  },
+  {
+   "id": "ntv_saglik",
+   "name": "NTV Sağlık",
+   "category": "Bilim ve Sağlık",
+   "url": "https://www.ntv.com.tr/saglik.rss",
+   "lang": "tr"
+  },
+  {
+   "id": "aa_bilim",
+   "name": "AA Bilim-Teknoloji",
+   "category": "Bilim ve Sağlık",
+   "url": "https://www.aa.com.tr/tr/rss/default?cat=bilim-teknoloji",
+   "lang": "tr"
+  },
+  {
+   "id": "bbc_world",
+   "name": "BBC World",
+   "category": "Dünya (İngilizce)",
+   "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+   "lang": "en"
+  },
+  {
+   "id": "guardian_world",
+   "name": "The Guardian World",
+   "category": "Dünya (İngilizce)",
+   "url": "https://www.theguardian.com/world/rss",
+   "lang": "en"
+  },
+  {
+   "id": "aljazeera",
+   "name": "Al Jazeera",
+   "category": "Dünya (İngilizce)",
+   "url": "https://www.aljazeera.com/xml/rss/all.xml",
+   "lang": "en"
+  },
+  {
+   "id": "nyt_home",
+   "name": "New York Times",
+   "category": "Dünya (İngilizce)",
+   "url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
+   "lang": "en"
+  },
+  {
+   "id": "npr",
+   "name": "NPR News",
+   "category": "Dünya (İngilizce)",
+   "url": "https://feeds.npr.org/1001/rss.xml",
+   "lang": "en"
+  },
+  {
+   "id": "theverge",
+   "name": "The Verge",
+   "category": "Teknoloji (İngilizce)",
+   "url": "https://www.theverge.com/rss/index.xml",
+   "lang": "en"
+  },
+  {
+   "id": "techcrunch",
+   "name": "TechCrunch",
+   "category": "Teknoloji (İngilizce)",
+   "url": "https://techcrunch.com/feed/",
+   "lang": "en"
+  },
+  {
+   "id": "arstechnica",
+   "name": "Ars Technica",
+   "category": "Teknoloji (İngilizce)",
+   "url": "https://feeds.arstechnica.com/arstechnica/index",
+   "lang": "en"
+  },
+  {
+   "id": "engadget",
+   "name": "Engadget",
+   "category": "Teknoloji (İngilizce)",
+   "url": "https://www.engadget.com/rss.xml",
+   "lang": "en"
+  },
+  {
+   "id": "wired",
+   "name": "Wired",
+   "category": "Teknoloji (İngilizce)",
+   "url": "https://www.wired.com/feed/rss",
+   "lang": "en"
+  },
+  {
+   "id": "hn",
+   "name": "Hacker News",
+   "category": "Teknoloji (İngilizce)",
+   "url": "https://hnrss.org/frontpage",
+   "lang": "en"
+  },
+  {
+   "id": "androidauthority",
+   "name": "Android Authority",
+   "category": "Teknoloji (İngilizce)",
+   "url": "https://www.androidauthority.com/feed/",
+   "lang": "en"
+  },
+  {
+   "id": "9to5google",
+   "name": "9to5Google",
+   "category": "Teknoloji (İngilizce)",
+   "url": "https://9to5google.com/feed/",
+   "lang": "en"
+  },
+  {
+   "id": "androidpolice",
+   "name": "Android Police",
+   "category": "Teknoloji (İngilizce)",
+   "url": "https://www.androidpolice.com/feed/",
+   "lang": "en"
+  },
+  {
+   "id": "gsmarena",
+   "name": "GSMArena",
+   "category": "Teknoloji (İngilizce)",
+   "url": "https://www.gsmarena.com/rss-news-reviews.php3",
+   "lang": "en"
+  },
+  {
+   "id": "nasa",
+   "name": "NASA",
+   "category": "Bilim (İngilizce)",
+   "url": "https://www.nasa.gov/news-release/feed/",
+   "lang": "en"
+  },
+  {
+   "id": "sciencedaily",
+   "name": "ScienceDaily",
+   "category": "Bilim (İngilizce)",
+   "url": "https://www.sciencedaily.com/rss/all.xml",
+   "lang": "en"
+  },
+  {
+   "id": "bbc_sport",
+   "name": "BBC Sport",
+   "category": "Spor (İngilizce)",
+   "url": "https://feeds.bbci.co.uk/sport/rss.xml",
+   "lang": "en"
+  },
+  {
+   "id": "espn",
+   "name": "ESPN",
+   "category": "Spor (İngilizce)",
+   "url": "https://www.espn.com/espn/rss/news",
+   "lang": "en"
+  }
+ ]
+}

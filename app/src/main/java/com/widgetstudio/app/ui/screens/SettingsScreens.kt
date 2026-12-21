@@ -136,6 +136,22 @@ fun SettingsScreen(vm: MainViewModel, go: (String) -> Unit) {
             NavRow("Ana ekrandaki widget'larım") { go("instances") }
             NavRow("Koleksiyon marketi", "Paketleri yönet") { go("market") }
         }
+        SectionCard("Tanılama") {
+            var crash by remember { mutableStateOf(com.widgetstudio.app.widget.Diagnostics.lastCrash(context)) }
+            var errs by remember { mutableStateOf(com.widgetstudio.app.widget.Diagnostics.widgetErrors(context)) }
+            Text(if (crash.isBlank() && errs.isBlank()) "Kayıtlı hata yok." else "Hata kaydı var. “Kopyala” ile alıp geliştiriciye iletebilirsiniz.",
+                color = MaterialTheme.colorScheme.onSurfaceVariant)
+            if (crash.isNotBlank()) Text("Son çökme:\n" + crash.take(600), style = MaterialTheme.typography.bodySmall)
+            if (errs.isNotBlank()) Text("Widget hataları:\n" + errs.takeLast(600), style = MaterialTheme.typography.bodySmall)
+            if (crash.isNotBlank() || errs.isNotBlank()) Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                OutlinedButton({
+                    val cm = context.getSystemService(android.content.ClipboardManager::class.java)
+                    cm.setPrimaryClip(android.content.ClipData.newPlainText("Widget Studio hata kaydı", "Android ${android.os.Build.VERSION.RELEASE} ${android.os.Build.MANUFACTURER} ${android.os.Build.MODEL}\n\n$crash\n\n$errs"))
+                    Toast.makeText(context, "Kopyalandı", Toast.LENGTH_SHORT).show()
+                }) { Text("Kopyala") }
+                OutlinedButton({ com.widgetstudio.app.widget.Diagnostics.clear(context); crash = ""; errs = "" }) { Text("Temizle") }
+            }
+        }
         SectionCard("Hakkında") {
             NavRow("Gizlilik politikası") { go("privacy") }
             Text("Widget Studio ${BuildConfig.VERSION_NAME} · motor v${BuildConfig.ENGINE_VERSION}", color = MaterialTheme.colorScheme.onSurfaceVariant)
