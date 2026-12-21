@@ -123,10 +123,34 @@ object OtherRenderers {
             "t_goal" -> image(ctx, bmp, Intents.action(ctx.context, ctx.appWidgetId, Intents.A_GOAL_INC))
             "t_shortcut" -> image(ctx, bmp, if (ctx.options.shortcutType.isBlank()) Intents.configure(ctx.context, ctx.appWidgetId)
                 else Intents.shortcut(ctx.context, ctx.appWidgetId, ctx.options.shortcutType, ctx.options.shortcutValue))
-            "t_quote", "t_progress", "t_currency", "t_rss", "t_quote_day" -> image(ctx, bmp,
+            "t_rss" -> if (ctx.preview || ctx.options.rssUrl.isBlank()) image(ctx, bmp, Intents.configure(ctx.context, ctx.appWidgetId)) else rssList(ctx)
+            "t_quote", "t_progress", "t_currency", "t_quote_day" -> image(ctx, bmp,
                 if (ctx.design.layout == "t_rss" && ctx.options.rssUrl.isBlank()) Intents.configure(ctx.context, ctx.appWidgetId) else Intents.action(ctx.context, ctx.appWidgetId, Intents.A_REFRESH))
             else -> image(ctx, bmp, Intents.configure(ctx.context, ctx.appWidgetId))
         }
+    }
+
+    /** Kaydırılabilir, her başlığı tıklanabilir RSS listesi (RemoteViewsService koleksiyonu). */
+    private fun rssList(ctx: RenderCtx): RemoteViews {
+        val c = ctx.context
+        val id = ctx.appWidgetId
+        val rv = RemoteViews(c.packageName, R.layout.w_rss)
+        rv.setImageViewBitmap(R.id.w_bg, Parts(ctx).surface())
+        rv.setTextViewText(R.id.rss_title, ctx.rss?.feedTitle?.ifBlank { null } ?: "Haber başlıkları")
+        rv.setTextColor(R.id.rss_title, ctx.accent)
+        rv.setTextColor(R.id.rss_empty, ctx.text2Color)
+        val svc = android.content.Intent(c, com.widgetstudio.app.widget.RssWidgetService::class.java)
+            .putExtra(android.appwidget.AppWidgetManager.EXTRA_APPWIDGET_ID, id)
+        svc.data = android.net.Uri.parse(svc.toUri(android.content.Intent.URI_INTENT_SCHEME))
+        @Suppress("DEPRECATION") rv.setRemoteAdapter(R.id.rss_list, svc)
+        rv.setEmptyView(R.id.rss_list, R.id.rss_empty)
+        val tmpl = android.app.PendingIntent.getActivity(c, id * 53 + 1, android.content.Intent(c, com.widgetstudio.app.widget.OpenLinkActivity::class.java),
+            android.app.PendingIntent.FLAG_UPDATE_CURRENT or android.app.PendingIntent.FLAG_MUTABLE)
+        rv.setPendingIntentTemplate(R.id.rss_list, tmpl)
+        rv.setOnClickPendingIntent(R.id.rss_refresh, Intents.action(c, id, Intents.A_REFRESH))
+        rv.setOnClickPendingIntent(R.id.rss_empty, Intents.configure(c, id))
+        rv.setOnClickPendingIntent(R.id.rss_title, Intents.openRoute(c, id, "rss"))
+        return rv
     }
 
     /** Pomodoro: kalan süre Chronometer geri sayımı ile canlı akar (Android 7+), pil dostu. */

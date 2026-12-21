@@ -104,11 +104,13 @@ class RenderCtx(
             val needsWeather = design.kind in setOf(WidgetKind.WEATHER, WidgetKind.FLIP, WidgetKind.DIGITAL, WidgetKind.ANALOG, WidgetKind.STUDIO, WidgetKind.CALENDAR)
             var weather = if (needsWeather) app.weather.cached() else null
             var sample = false
+            // İlk eklemede önbellek boşsa hemen indir (çevrimdışıysa sessizce geçer)
+            if (weather == null && needsWeather && !preview) weather = app.weather.refresh().getOrNull()
             if (weather == null && preview && needsWeather) { weather = WeatherRepository.sample(); sample = true }
             val note = if (design.kind == WidgetKind.NOTE) (options.noteId?.let { dao.note(it) } ?: if (preview) dao.notes().firstOrNull() else null) else null
             val special = if (design.kind == WidgetKind.CALENDAR || design.kind == WidgetKind.TOOL) dao.specialDays() else emptyList()
-            val currency = if (design.layout == "currency") app.feeds.cachedCurrency(options.currencyBase) else null
-            val rss = if (design.layout == "rss" && options.rssUrl.isNotBlank()) app.feeds.cachedRss(options.rssUrl) else null
+            val currency = if (design.layout == "t_currency") (app.feeds.cachedCurrency(options.currencyBase) ?: app.feeds.currency(options.currencyBase)) else null
+            val rss = if (design.layout == "t_rss" && options.rssUrl.isNotBlank()) (app.feeds.cachedRss(options.rssUrl) ?: app.feeds.rss(options.rssUrl)) else null
             val np = if (design.kind == WidgetKind.MUSIC) com.widgetstudio.app.data.MediaHub.nowPlaying(context) else null
             return RenderCtx(context, design, options, wDp, hDp, appWidgetId, preview, settings, weather, sample, note, studio, special, currency, rss, np)
         }

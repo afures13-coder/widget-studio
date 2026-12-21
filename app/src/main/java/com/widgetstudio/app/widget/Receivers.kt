@@ -93,7 +93,10 @@ class WidgetActionReceiver : BroadcastReceiver() {
         val wsa = WidgetStudioApp.get(app)
         when (d.layout) {
             "t_currency" -> wsa.feeds.currency(o.currencyBase, maxAgeMin = 30)
-            "t_rss" -> if (o.rssUrl.isNotBlank()) wsa.feeds.rss(o.rssUrl, maxAgeMin = 5)
+            "t_rss" -> if (o.rssUrl.isNotBlank()) {
+                wsa.feeds.rss(o.rssUrl, maxAgeMin = 5)
+                AppWidgetManager.getInstance(app).notifyAppWidgetViewDataChanged(id, com.widgetstudio.app.R.id.rss_list)
+            }
         }
         if (d.kind == WidgetKind.WEATHER) wsa.weather.refresh(force = true)
     }
@@ -127,7 +130,10 @@ class RefreshWorker(context: Context, params: WorkerParameters) : CoroutineWorke
             val (d, o) = p
             when (d.layout) {
                 "t_currency" -> wsa.feeds.currency(o.currencyBase)
-                "t_rss" -> if (o.rssUrl.isNotBlank()) wsa.feeds.rss(o.rssUrl)
+                "t_rss" -> if (o.rssUrl.isNotBlank()) {
+                    wsa.feeds.rss(o.rssUrl)
+                    AppWidgetManager.getInstance(app).notifyAppWidgetViewDataChanged(id, com.widgetstudio.app.R.id.rss_list)
+                }
                 "p_slideshow" -> if (o.photos.size > 1) WidgetUpdater.updateOptions(app, id) { it.copy(photoIndex = it.photoIndex + 1) }
             }
         }

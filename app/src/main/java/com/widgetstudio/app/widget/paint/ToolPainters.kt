@@ -42,7 +42,7 @@ object ToolPainters {
         val pad = 14 * u
         val note = ctx.note
         val lay = ctx.design.layout
-        val paper = note?.color?.let { Gfx.color(it) } ?: Gfx.color(ctx.style.bg)
+        val paper = note?.color?.let { Gfx.color(it) } ?: Gfx.color(if (lay == "n_sticky") "#FFE28A" else ctx.style.bg)
         when (lay) {
             "n_sticky" -> {
                 // yapışkan not: kıvrık köşe + bant
