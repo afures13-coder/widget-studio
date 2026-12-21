@@ -21,7 +21,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Kaynak paketini (tools/bootstrap_files.json) ac
+      - name: Kaynak paketini ac (varsa)
         run: |
           if [ -f tools/bootstrap_files.json ]; then
             python3 - <<'PY'
@@ -40,8 +40,6 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      # Android SDK GitHub runner'da hazir kurulu
-
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.11.1'
@@ -53,9 +51,6 @@ jobs:
           if [ -n "$KS_B64" ]; then
             echo "$KS_B64" | base64 -d > "$RUNNER_TEMP/release.jks"
             echo "WS_KEYSTORE_PATH=$RUNNER_TEMP/release.jks" >> $GITHUB_ENV
-            echo "Imza anahtari bulundu."
-          else
-            echo "Imza anahtari yok: release APK imzasiz uretilecek."
           fi
 
       - name: Test + Debug APK + Release APK
@@ -66,7 +61,32 @@ jobs:
           WS_KEY_PASSWORD: ${{ secrets.WS_KEY_PASSWORD }}
         run: |
           set -o pipefail
-          gradle --no-daemon --continue testDebugUnitTest assembleDebug assembleRelease 2>&1 | tee build.log
+          gradle --no-daemon --continue testDebugUnitTest assembleDebug assembleDebugAndroidTest assembleRelease 2>&1 | tee build.log
+
+      - name: RSS kaynaklarini dogrula
+        if: always()
+        run: |
+          mkdir -p ci-out
+          python3 ci/check_feeds.py app/src/main/assets/rss_feeds.json > ci-out/feeds_report.txt 2>&1 || true
+
+      - name: KVM
+        if: steps.build.outcome == 'success'
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
+      - name: Emulatorde widget testi ve ekran goruntuleri
+        if: steps.build.outcome == 'success'
+        continue-on-error: true
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 35
+          arch: x86_64
+          target: google_apis
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -no-snapshot
+          script: bash ci/emulator.sh
 
       - name: Derleme kaydini ci-logs dalina yaz
         if: always()
@@ -74,6 +94,7 @@ jobs:
           mkdir -p /tmp/ci && cp build.log /tmp/ci/build.log 2>/dev/null || echo "log yok" > /tmp/ci/build.log
           grep -E "^e: |error:|FAILED|What went wrong|AAPT|failed" -A3 /tmp/ci/build.log | head -400 > /tmp/ci/errors.txt || true
           mkdir -p /tmp/ci/tests && cp -r app/build/test-results /tmp/ci/tests/ 2>/dev/null || true
+          cp -r ci-out /tmp/ci/ 2>/dev/null || true
           echo "${{ job.status }} ${{ github.sha }} $(date -u)" > /tmp/ci/status.txt
           if [ "${{ steps.build.outcome }}" = "success" ]; then echo "BUILD_OK" >> /tmp/ci/status.txt; else echo "BUILD_FAILED" >> /tmp/ci/status.txt; fi
           cd /tmp/ci
@@ -82,7 +103,7 @@ jobs:
           git add -A && git commit -qm "CI log ${{ github.sha }}"
           git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" ci-logs
 
-      - name: APK'lari release klasorune koy (+ eksikse gradle wrapper)
+      - name: APK'lari release klasorune koy
         if: steps.build.outcome == 'success'
         run: |
           if [ ! -f gradle/wrapper/gradle-wrapper.jar ]; then gradle wrapper --gradle-version 8.11.1; git add -f gradlew gradlew.bat gradle/wrapper; fi
@@ -90,19 +111,27 @@ jobs:
             python3 -c "import json,subprocess; d=json.load(open('tools/bootstrap_files.json',encoding='utf-8')); subprocess.run(['git','add','-f']+list(d.keys()),check=True)"
             git rm -q tools/bootstrap_files.json
           fi
+          VN=$(grep -oP 'versionName = "\K[^"]+' app/build.gradle.kts)
+          echo "VN=$VN" >> $GITHUB_ENV
+          rm -f release/*.apk
           mkdir -p release
-          cp app/build/outputs/apk/debug/app-debug.apk release/WidgetStudio-1.0.0-debug.apk
+          cp app/build/outputs/apk/debug/app-debug.apk release/WidgetStudio-$VN.apk
           for f in app/build/outputs/apk/release/*.apk; do
-            if [ -f "$f" ]; then cp "$f" "release/WidgetStudio-1.0.0-$(basename "$f" .apk | sed 's/^app-//').apk"; fi
+            if [ -f "$f" ]; then cp "$f" "release/WidgetStudio-$VN-$(basename "$f" .apk | sed 's/^app-//').apk"; fi
           done
-          ls -la release
           git config user.name "ci"; git config user.email "ci@users.noreply.github.com"
-          git add release/*.apk
-          git commit -m "APK: ${{ github.sha }} [skip ci]" || exit 0
+          git add -A release
+          git commit -m "APK $VN: ${{ github.sha }} [skip ci]" || exit 0
           git push
 
-      - uses: actions/upload-artifact@v4
+      - name: GitHub Release olustur
         if: steps.build.outcome == 'success'
+        uses: softprops/action-gh-release@v2
         with:
-          name: widget-studio-apk
-          path: release/*.apk
+          tag_name: v${{ env.VN }}-b${{ github.run_number }}
+          name: Widget Studio ${{ env.VN }} (derleme ${{ github.run_number }})
+          make_latest: true
+          body: |
+            Kurulum: telefona **WidgetStudio-${{ env.VN }}.apk** dosyasini indirip acin (bilinmeyen kaynaklara izin verin).
+            Imzasiz release APK yalnizca imza anahtari eklenince kurulabilir hale gelir.
+          files: release/*.apk
